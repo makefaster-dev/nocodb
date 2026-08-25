@@ -8,6 +8,17 @@ import { injectBrandingMeta } from '~/helpers/brandingHtml';
 import { setFrameGuardHeaders } from '~/helpers/frameGuard';
 
 /**
+ * Build assets under /_nuxt/ carry a content hash in the filename, so any
+ * change produces a new URL: serve them with a long-lived immutable
+ * Cache-Control so repeat visits skip both transfer and revalidation.
+ */
+function setStaticCacheHeaders(urlPath: string, res: Response) {
+  if (urlPath.startsWith('/_nuxt/')) {
+    res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+  }
+}
+
+/**
  * Serve build-time precompressed siblings (asset.js.br / asset.js.gz) for
  * static GUI files when the client accepts that encoding. Falls through to
  * plain express.static when no sibling exists.
@@ -34,6 +45,7 @@ function servePrecompressed(distPath: string) {
       res.setHeader('Vary', 'Accept-Encoding');
       const type = express.static.mime.lookup(filePath, 'application/octet-stream');
       res.setHeader('Content-Type', type);
+      setStaticCacheHeaders(urlPath, res);
       return res.sendFile(candidate);
     }
     return next();
@@ -67,7 +79,15 @@ export class GuiMiddleware implements NestMiddleware {
 
       const router = express.Router();
       router.use('/', servePrecompressed(distPath));
-      router.use('/', express.static(distPath));
+      router.use(
+        '/',
+        express.static(distPath, {
+          setHeaders: (res, servedPath) => {
+            const rel = `/${path.relative(distPath, servedPath).split(path.sep).join('/')}`;
+            setStaticCacheHeaders(rel, res);
+          },
+        }),
+      );
       this.staticRouter = router;
     } catch {
       // dist path not available
