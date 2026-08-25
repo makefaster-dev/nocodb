@@ -7,6 +7,39 @@ import type { Request, Response } from 'express';
 import { injectBrandingMeta } from '~/helpers/brandingHtml';
 import { setFrameGuardHeaders } from '~/helpers/frameGuard';
 
+/**
+ * Serve build-time precompressed siblings (asset.js.br / asset.js.gz) for
+ * static GUI files when the client accepts that encoding. Falls through to
+ * plain express.static when no sibling exists.
+ */
+function servePrecompressed(distPath: string) {
+  const encodings: Array<{ ext: string; encoding: string }> = [
+    { ext: '.br', encoding: 'br' },
+    { ext: '.gz', encoding: 'gzip' },
+  ];
+  return (req: Request, res: Response, next: () => void) => {
+    if (req.method !== 'GET' && req.method !== 'HEAD') return next();
+    const acceptEncoding = String(req.headers['accept-encoding'] || '');
+    const urlPath = req.path;
+    // Only real static files, never the SPA fallback, and never anything
+    // that escapes the dist dir.
+    if (urlPath.includes('..') || !path.extname(urlPath)) return next();
+    const filePath = path.join(distPath, urlPath);
+    if (!filePath.startsWith(distPath)) return next();
+    for (const { ext, encoding } of encodings) {
+      if (!acceptEncoding.includes(encoding)) continue;
+      const candidate = filePath + ext;
+      if (!fs.existsSync(candidate)) continue;
+      res.setHeader('Content-Encoding', encoding);
+      res.setHeader('Vary', 'Accept-Encoding');
+      const type = express.static.mime.lookup(filePath, 'application/octet-stream');
+      res.setHeader('Content-Type', type);
+      return res.sendFile(candidate);
+    }
+    return next();
+  };
+}
+
 @Injectable()
 export class GuiMiddleware implements NestMiddleware {
   private staticRouter: express.Router | null = null;
@@ -33,6 +66,7 @@ export class GuiMiddleware implements NestMiddleware {
       );
 
       const router = express.Router();
+      router.use('/', servePrecompressed(distPath));
       router.use('/', express.static(distPath));
       this.staticRouter = router;
     } catch {

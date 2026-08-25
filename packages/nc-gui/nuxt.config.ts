@@ -41,6 +41,13 @@ export default defineNuxtConfig({
   },
   spaLoadingTemplate: false,
 
+  // Emit .gz/.br siblings for the generated static assets so the server can
+  // serve precompressed text resources (JS/CSS/SVG/JSON) to clients that
+  // accept those encodings.
+  nitro: {
+    compressPublicAssets: { gzip: true, brotli: true },
+  },
+
   app: {
     // out-in page transitions permanently blank the outlet on Nuxt 4: a re-keyed page <Suspense>
     // makes Transition wait for an afterLeave that Vue never fires for Suspense children
