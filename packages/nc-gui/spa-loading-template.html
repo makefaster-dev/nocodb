@@ -1,0 +1,7 @@
+<!-- Static boot shell: paints the brand logo where the entry page renders it,
+     so the largest contentful paint happens on HTML+CSS instead of waiting
+     for the app bundle to mount. Removed by the app on mount. The overlay is
+     fixed because the empty app root above it fills the viewport. -->
+<div style="position: fixed; top: 185px; left: 0; right: 0; display: flex; justify-content: center; pointer-events: none">
+  <img src="/apple-touch-icon-180x180.png" width="90" height="90" alt="NocoDB" />
+</div>

@@ -39,7 +39,7 @@ export default defineNuxtConfig({
       hideMessageBubble: true,
     },
   },
-  spaLoadingTemplate: false,
+  spaLoadingTemplate: './spa-loading-template.html',
 
   // Emit .gz/.br siblings for the generated static assets so the server can
   // serve precompressed text resources (JS/CSS/SVG/JSON) to clients that
