@@ -1,877 +1,878 @@
-import MdiCheckBold from '~icons/mdi/check-bold'
-import MdiCropSquare from '~icons/mdi/crop-square'
-import MdiCheckCircleOutline from '~icons/mdi/check-circle-outline'
-import MdiCheckboxMarkedCircle from '~icons/mdi/checkbox-marked-circle'
-import MdiCheckboxBlankCircleOutline from '~icons/mdi/checkbox-blank-circle-outline'
-import MdiStar from '~icons/mdi/star'
-import MdiStarOutline from '~icons/mdi/star-outline'
-import MdiHeart from '~icons/mdi/heart'
-import MdiHeartOutline from '~icons/mdi/heart-outline'
-import LayoutSidebar from '~icons/tabler/layout-sidebar'
-import MdiMoonFull from '~icons/mdi/moon-full'
-import MdiMoonNew from '~icons/mdi/moon-new'
-import MdiThumbUp from '~icons/mdi/thumb-up'
-import MdiThumbUpOutline from '~icons/mdi/thumb-up-outline'
-import MdiFlag from '~icons/mdi/flag'
-import MdiFlagOutline from '~icons/mdi/flag-outline'
-import MsMove from '~icons/material-symbols/drive-file-move-outline'
-import MSCloseRounded from '~icons/material-symbols/close-rounded'
-import MdiTableLarge from '~icons/mdi/table-large'
-import MdiEyeCircleOutline from '~icons/mdi/eye-circle-outline'
-import MsGroup from '~icons/material-symbols/groups-outline-rounded'
-import MsAddBoxOutline from '~icons/nc-icons/add-box'
-import LogosAirtable from '~icons/logos/airtable'
-import MsSort from '~icons/material-symbols/sort'
-import MaterialSymbolsEdit from '~icons/material-symbols/edit-outline-rounded'
-import MaterialSymbolsWarningOutlineRounded from '~icons/material-symbols/warning-outline-rounded'
-import MaterialSymbolsDragIndicator from '~icons/ri/draggable'
-import PlusSquare from '~icons/nc-icons/plus-square'
-import MobileShare from '~icons/nc-icons/share'
-import PhLayout from '~icons/ph/layout'
-import Minus from '~icons/material-symbols/remove-rounded'
-import Code from '~icons/material-symbols/code-rounded'
-import Palette from '~icons/material-symbols/palette-outline'
-import MsSync from '~icons/material-symbols/sync-rounded'
-import MdiRefresh from '~icons/mdi/refresh'
-import ApiSnippet from '~icons/material-symbols/settings-ethernet-rounded'
-import Phishing from '~icons/material-symbols/phishing-outline-rounded'
-import MdiAccountGroup from '~icons/mdi/account-group'
-import MdiDotsVertical from '~icons/mdi/dots-vertical'
-import MdiDotsHorizontal from '~icons/mdi/dots-horizontal'
-import MdiPdf from '~icons/mdi/file-pdf'
-import PhExcelThin from '~icons/ph/microsoft-excel-logo-light'
-import VscodeIconsExcelColored from '~icons/vscode-icons/file-type-excel'
-import PhCsvThin from '~icons/ph/file-csv'
-import PhSplitVerticalThin from '~icons/material-symbols/height-rounded'
-import PhSplitHorizontalThin from '~icons/material-symbols/arrow-range-rounded'
-import LogosDiscordIcon from '~icons/logos/discord-icon'
-import LogosRedditIcon from '~icons/logos/reddit-icon'
-import RiTwitterXFill from '~icons/ri/twitter-x-line'
-import PhGithubLogoLight from '~icons/ph/github-logo-light'
-import MsInfo from '~icons/material-symbols/info-outline-rounded'
-import PhSparkleFill from '~icons/ph/sparkle-fill'
-import MsDatabase from '~icons/mdi/database-outline'
-import MdiDatabaseSearch from '~icons/mdi/database-search'
-import MdiMagicStaff from '~icons/mdi/magic-staff'
-import PhCaretDoubleLeftThin from '~icons/ph/caret-double-left-light'
-import Right from '~icons/material-symbols/chevron-right-rounded'
-import Left from '~icons/material-symbols/chevron-left-rounded'
-import Up from '~icons/material-symbols/keyboard-arrow-up-rounded'
-import Down from '~icons/material-symbols/keyboard-arrow-down-rounded'
-import PhTriangleFill from '~icons/ph/triangle-fill'
-import LcSend from '~icons/lucide/send'
-import MdiPuzzle from '~icons/mdi/puzzle'
-import MaterialSymbolsArrowDropUp from '~icons/material-symbols/arrow-drop-up'
-import MaterialSymbolsArrowDropDown from '~icons/material-symbols/arrow-drop-down'
+import { defineAsyncComponent } from 'vue'
+const MdiCheckBold = defineAsyncComponent(() => import('~icons/mdi/check-bold'))
+const MdiCropSquare = defineAsyncComponent(() => import('~icons/mdi/crop-square'))
+const MdiCheckCircleOutline = defineAsyncComponent(() => import('~icons/mdi/check-circle-outline'))
+const MdiCheckboxMarkedCircle = defineAsyncComponent(() => import('~icons/mdi/checkbox-marked-circle'))
+const MdiCheckboxBlankCircleOutline = defineAsyncComponent(() => import('~icons/mdi/checkbox-blank-circle-outline'))
+const MdiStar = defineAsyncComponent(() => import('~icons/mdi/star'))
+const MdiStarOutline = defineAsyncComponent(() => import('~icons/mdi/star-outline'))
+const MdiHeart = defineAsyncComponent(() => import('~icons/mdi/heart'))
+const MdiHeartOutline = defineAsyncComponent(() => import('~icons/mdi/heart-outline'))
+const LayoutSidebar = defineAsyncComponent(() => import('~icons/tabler/layout-sidebar'))
+const MdiMoonFull = defineAsyncComponent(() => import('~icons/mdi/moon-full'))
+const MdiMoonNew = defineAsyncComponent(() => import('~icons/mdi/moon-new'))
+const MdiThumbUp = defineAsyncComponent(() => import('~icons/mdi/thumb-up'))
+const MdiThumbUpOutline = defineAsyncComponent(() => import('~icons/mdi/thumb-up-outline'))
+const MdiFlag = defineAsyncComponent(() => import('~icons/mdi/flag'))
+const MdiFlagOutline = defineAsyncComponent(() => import('~icons/mdi/flag-outline'))
+const MsMove = defineAsyncComponent(() => import('~icons/material-symbols/drive-file-move-outline'))
+const MSCloseRounded = defineAsyncComponent(() => import('~icons/material-symbols/close-rounded'))
+const MdiTableLarge = defineAsyncComponent(() => import('~icons/mdi/table-large'))
+const MdiEyeCircleOutline = defineAsyncComponent(() => import('~icons/mdi/eye-circle-outline'))
+const MsGroup = defineAsyncComponent(() => import('~icons/material-symbols/groups-outline-rounded'))
+const MsAddBoxOutline = defineAsyncComponent(() => import('~icons/nc-icons/add-box'))
+const LogosAirtable = defineAsyncComponent(() => import('~icons/logos/airtable'))
+const MsSort = defineAsyncComponent(() => import('~icons/material-symbols/sort'))
+const MaterialSymbolsEdit = defineAsyncComponent(() => import('~icons/material-symbols/edit-outline-rounded'))
+const MaterialSymbolsWarningOutlineRounded = defineAsyncComponent(() => import('~icons/material-symbols/warning-outline-rounded'))
+const MaterialSymbolsDragIndicator = defineAsyncComponent(() => import('~icons/ri/draggable'))
+const PlusSquare = defineAsyncComponent(() => import('~icons/nc-icons/plus-square'))
+const MobileShare = defineAsyncComponent(() => import('~icons/nc-icons/share'))
+const PhLayout = defineAsyncComponent(() => import('~icons/ph/layout'))
+const Minus = defineAsyncComponent(() => import('~icons/material-symbols/remove-rounded'))
+const Code = defineAsyncComponent(() => import('~icons/material-symbols/code-rounded'))
+const Palette = defineAsyncComponent(() => import('~icons/material-symbols/palette-outline'))
+const MsSync = defineAsyncComponent(() => import('~icons/material-symbols/sync-rounded'))
+const MdiRefresh = defineAsyncComponent(() => import('~icons/mdi/refresh'))
+const ApiSnippet = defineAsyncComponent(() => import('~icons/material-symbols/settings-ethernet-rounded'))
+const Phishing = defineAsyncComponent(() => import('~icons/material-symbols/phishing-outline-rounded'))
+const MdiAccountGroup = defineAsyncComponent(() => import('~icons/mdi/account-group'))
+const MdiDotsVertical = defineAsyncComponent(() => import('~icons/mdi/dots-vertical'))
+const MdiDotsHorizontal = defineAsyncComponent(() => import('~icons/mdi/dots-horizontal'))
+const MdiPdf = defineAsyncComponent(() => import('~icons/mdi/file-pdf'))
+const PhExcelThin = defineAsyncComponent(() => import('~icons/ph/microsoft-excel-logo-light'))
+const VscodeIconsExcelColored = defineAsyncComponent(() => import('~icons/vscode-icons/file-type-excel'))
+const PhCsvThin = defineAsyncComponent(() => import('~icons/ph/file-csv'))
+const PhSplitVerticalThin = defineAsyncComponent(() => import('~icons/material-symbols/height-rounded'))
+const PhSplitHorizontalThin = defineAsyncComponent(() => import('~icons/material-symbols/arrow-range-rounded'))
+const LogosDiscordIcon = defineAsyncComponent(() => import('~icons/logos/discord-icon'))
+const LogosRedditIcon = defineAsyncComponent(() => import('~icons/logos/reddit-icon'))
+const RiTwitterXFill = defineAsyncComponent(() => import('~icons/ri/twitter-x-line'))
+const PhGithubLogoLight = defineAsyncComponent(() => import('~icons/ph/github-logo-light'))
+const MsInfo = defineAsyncComponent(() => import('~icons/material-symbols/info-outline-rounded'))
+const PhSparkleFill = defineAsyncComponent(() => import('~icons/ph/sparkle-fill'))
+const MsDatabase = defineAsyncComponent(() => import('~icons/mdi/database-outline'))
+const MdiDatabaseSearch = defineAsyncComponent(() => import('~icons/mdi/database-search'))
+const MdiMagicStaff = defineAsyncComponent(() => import('~icons/mdi/magic-staff'))
+const PhCaretDoubleLeftThin = defineAsyncComponent(() => import('~icons/ph/caret-double-left-light'))
+const Right = defineAsyncComponent(() => import('~icons/material-symbols/chevron-right-rounded'))
+const Left = defineAsyncComponent(() => import('~icons/material-symbols/chevron-left-rounded'))
+const Up = defineAsyncComponent(() => import('~icons/material-symbols/keyboard-arrow-up-rounded'))
+const Down = defineAsyncComponent(() => import('~icons/material-symbols/keyboard-arrow-down-rounded'))
+const PhTriangleFill = defineAsyncComponent(() => import('~icons/ph/triangle-fill'))
+const LcSend = defineAsyncComponent(() => import('~icons/lucide/send'))
+const MdiPuzzle = defineAsyncComponent(() => import('~icons/mdi/puzzle'))
+const MaterialSymbolsArrowDropUp = defineAsyncComponent(() => import('~icons/material-symbols/arrow-drop-up'))
+const MaterialSymbolsArrowDropDown = defineAsyncComponent(() => import('~icons/material-symbols/arrow-drop-down'))
 
-import HasManyIcon from '~icons/nc-icons/hasmany'
-import ManytoManyIcon from '~icons/nc-icons/manytomany'
-import BelongsToIcon from '~icons/nc-icons/belongsto'
-import HasManySolidIcon from '~icons/nc-icons/hm-solid'
-import ManytoManySolidIcon from '~icons/nc-icons/mm-solid'
-import BelongsToSolidIcon from '~icons/nc-icons/bt-solid'
-import Record from '~icons/nc-icons/record'
-import TableCurrent from '~icons/nc-icons/table-current'
-import Project from '~icons/nc-icons/project'
-import LookupIcon from '~icons/nc-icons/lookup'
-import FileImageIcon from '~icons/nc-icons/file-image'
-import AutomationIcon from '~icons/nc-icons/automations'
-import AiPlayIcon from '~icons/nc-icons/ai-play'
+const HasManyIcon = defineAsyncComponent(() => import('~icons/nc-icons/hasmany'))
+const ManytoManyIcon = defineAsyncComponent(() => import('~icons/nc-icons/manytomany'))
+const BelongsToIcon = defineAsyncComponent(() => import('~icons/nc-icons/belongsto'))
+const HasManySolidIcon = defineAsyncComponent(() => import('~icons/nc-icons/hm-solid'))
+const ManytoManySolidIcon = defineAsyncComponent(() => import('~icons/nc-icons/mm-solid'))
+const BelongsToSolidIcon = defineAsyncComponent(() => import('~icons/nc-icons/bt-solid'))
+const Record = defineAsyncComponent(() => import('~icons/nc-icons/record'))
+const TableCurrent = defineAsyncComponent(() => import('~icons/nc-icons/table-current'))
+const Project = defineAsyncComponent(() => import('~icons/nc-icons/project'))
+const LookupIcon = defineAsyncComponent(() => import('~icons/nc-icons/lookup'))
+const FileImageIcon = defineAsyncComponent(() => import('~icons/nc-icons/file-image'))
+const AutomationIcon = defineAsyncComponent(() => import('~icons/nc-icons/automations'))
+const AiPlayIcon = defineAsyncComponent(() => import('~icons/nc-icons/ai-play'))
 
-import PhUsers from '~icons/ph/users'
-import PhUser from '~icons/ph/user'
+const PhUsers = defineAsyncComponent(() => import('~icons/ph/users'))
+const PhUser = defineAsyncComponent(() => import('~icons/ph/user'))
 
 // Roles
-import SuperAdmin from '~icons/nc-icons/super-admin'
-import Owner from '~icons/nc-icons/owner'
-import Creator from '~icons/nc-icons/creator'
-import Editor from '~icons/nc-icons/editor'
-import Commentor from '~icons/nc-icons/commentor'
-import Viewer from '~icons/nc-icons/viewer'
-import NoAccess from '~icons/nc-icons/no-access'
+const SuperAdmin = defineAsyncComponent(() => import('~icons/nc-icons/super-admin'))
+const Owner = defineAsyncComponent(() => import('~icons/nc-icons/owner'))
+const Creator = defineAsyncComponent(() => import('~icons/nc-icons/creator'))
+const Editor = defineAsyncComponent(() => import('~icons/nc-icons/editor'))
+const Commentor = defineAsyncComponent(() => import('~icons/nc-icons/commentor'))
+const Viewer = defineAsyncComponent(() => import('~icons/nc-icons/viewer'))
+const NoAccess = defineAsyncComponent(() => import('~icons/nc-icons/no-access'))
 
 // toolbar
-import Fields from '~icons/nc-icons/fields'
-import Filter from '~icons/nc-icons/filter'
-import Group from '~icons/nc-icons/group'
-import Sort from '~icons/nc-icons/sort'
+const Fields = defineAsyncComponent(() => import('~icons/nc-icons/fields'))
+const Filter = defineAsyncComponent(() => import('~icons/nc-icons/filter'))
+const Group = defineAsyncComponent(() => import('~icons/nc-icons/group'))
+const Sort = defineAsyncComponent(() => import('~icons/nc-icons/sort'))
 
 // NocoDB Icons
-import NcEye from '~icons/nc-icons/eye'
-import NcEyeOff from '~icons/nc-icons/eye-off'
-import NcStar from '~icons/nc-icons/star'
-import NcUnStar from '~icons/nc-icons/star-remove'
-import NcSearch from '~icons/nc-icons/search'
-import NcCreditCard from '~icons/nc-icons/credit-card'
-import NcLayers from '~icons/nc-icons/layers'
-import NcUser from '~icons/nc-icons/user'
-import NcUsers from '~icons/nc-icons/users'
-import NcCheck from '~icons/nc-icons/check'
-import NcIconsRowHeightMedium from '~icons/nc-icons/row-height-medium'
-import NcIconsRowHeightShort from '~icons/nc-icons/row-height-short'
-import NcIconsRowHeightTall from '~icons/nc-icons/row-height-tall'
-import NcIconsRowHeightExtraTall from '~icons/nc-icons/row-height-extra-tall'
-import NcIconsGift from '~icons/nc-icons/gift'
-import NcArticle from '~icons/nc-icons/article'
-import NcCommentHere from '~icons/nc-icons/comment-here'
-import NcAddDataSource from '~icons/nc-icons/add-data-source'
-import NcDatabaseIcon from '~icons/nc-icons/database'
-import NcChevronDown from '~icons/nc-icons/chevron-down'
-import NcChevronUpDown from '~icons/nc-icons/chevron-up-down'
-import NcTrash from '~icons/nc-icons/trash'
-import NcPencil from '~icons/nc-icons/pencil'
-import NcRename from '~icons/nc-icons/rename'
-import NcDuplicate from '~icons/nc-icons/duplicate'
-import NcEdit from '~icons/nc-icons/edit'
-import NcCopy from '~icons/nc-icons/copy'
-import NcPaste from '~icons/nc-icons/paste'
-import NcArrowUp from '~icons/nc-icons/arrow-up'
-import NcArrowDown from '~icons/nc-icons/arrow-down'
-import NcArrowLeft from '~icons/nc-icons/arrow-left'
-import NcArrowRight from '~icons/nc-icons/arrow-right'
-import NcUpload from '~icons/nc-icons/upload'
-import NcDownload from '~icons/nc-icons/download'
-import NcOffice from '~icons/nc-icons/office'
-import NcArrowUpRight from '~icons/nc-icons/arrow-up-right'
-import NcSlash from '~icons/nc-icons/slash'
-import NcNotification from '~icons/nc-icons/bell'
-import NcCheckCircle from '~icons/nc-icons/check-circle'
-import NcCheckFill from '~icons/nc-icons/checkFill'
-import NcExternalLink from '~icons/nc-icons/external-link'
-import NcCamera from '~icons/nc-icons/camera'
-import NcRefreshCW from '~icons/nc-icons/refresh-cw'
-import NcBulb from '~icons/nc-icons/bulb'
-import NcSnow from '~icons/nc-icons/snow'
+const NcEye = defineAsyncComponent(() => import('~icons/nc-icons/eye'))
+const NcEyeOff = defineAsyncComponent(() => import('~icons/nc-icons/eye-off'))
+const NcStar = defineAsyncComponent(() => import('~icons/nc-icons/star'))
+const NcUnStar = defineAsyncComponent(() => import('~icons/nc-icons/star-remove'))
+const NcSearch = defineAsyncComponent(() => import('~icons/nc-icons/search'))
+const NcCreditCard = defineAsyncComponent(() => import('~icons/nc-icons/credit-card'))
+const NcLayers = defineAsyncComponent(() => import('~icons/nc-icons/layers'))
+const NcUser = defineAsyncComponent(() => import('~icons/nc-icons/user'))
+const NcUsers = defineAsyncComponent(() => import('~icons/nc-icons/users'))
+const NcCheck = defineAsyncComponent(() => import('~icons/nc-icons/check'))
+const NcIconsRowHeightMedium = defineAsyncComponent(() => import('~icons/nc-icons/row-height-medium'))
+const NcIconsRowHeightShort = defineAsyncComponent(() => import('~icons/nc-icons/row-height-short'))
+const NcIconsRowHeightTall = defineAsyncComponent(() => import('~icons/nc-icons/row-height-tall'))
+const NcIconsRowHeightExtraTall = defineAsyncComponent(() => import('~icons/nc-icons/row-height-extra-tall'))
+const NcIconsGift = defineAsyncComponent(() => import('~icons/nc-icons/gift'))
+const NcArticle = defineAsyncComponent(() => import('~icons/nc-icons/article'))
+const NcCommentHere = defineAsyncComponent(() => import('~icons/nc-icons/comment-here'))
+const NcAddDataSource = defineAsyncComponent(() => import('~icons/nc-icons/add-data-source'))
+const NcDatabaseIcon = defineAsyncComponent(() => import('~icons/nc-icons/database'))
+const NcChevronDown = defineAsyncComponent(() => import('~icons/nc-icons/chevron-down'))
+const NcChevronUpDown = defineAsyncComponent(() => import('~icons/nc-icons/chevron-up-down'))
+const NcTrash = defineAsyncComponent(() => import('~icons/nc-icons/trash'))
+const NcPencil = defineAsyncComponent(() => import('~icons/nc-icons/pencil'))
+const NcRename = defineAsyncComponent(() => import('~icons/nc-icons/rename'))
+const NcDuplicate = defineAsyncComponent(() => import('~icons/nc-icons/duplicate'))
+const NcEdit = defineAsyncComponent(() => import('~icons/nc-icons/edit'))
+const NcCopy = defineAsyncComponent(() => import('~icons/nc-icons/copy'))
+const NcPaste = defineAsyncComponent(() => import('~icons/nc-icons/paste'))
+const NcArrowUp = defineAsyncComponent(() => import('~icons/nc-icons/arrow-up'))
+const NcArrowDown = defineAsyncComponent(() => import('~icons/nc-icons/arrow-down'))
+const NcArrowLeft = defineAsyncComponent(() => import('~icons/nc-icons/arrow-left'))
+const NcArrowRight = defineAsyncComponent(() => import('~icons/nc-icons/arrow-right'))
+const NcUpload = defineAsyncComponent(() => import('~icons/nc-icons/upload'))
+const NcDownload = defineAsyncComponent(() => import('~icons/nc-icons/download'))
+const NcOffice = defineAsyncComponent(() => import('~icons/nc-icons/office'))
+const NcArrowUpRight = defineAsyncComponent(() => import('~icons/nc-icons/arrow-up-right'))
+const NcSlash = defineAsyncComponent(() => import('~icons/nc-icons/slash'))
+const NcNotification = defineAsyncComponent(() => import('~icons/nc-icons/bell'))
+const NcCheckCircle = defineAsyncComponent(() => import('~icons/nc-icons/check-circle'))
+const NcCheckFill = defineAsyncComponent(() => import('~icons/nc-icons/checkFill'))
+const NcExternalLink = defineAsyncComponent(() => import('~icons/nc-icons/external-link'))
+const NcCamera = defineAsyncComponent(() => import('~icons/nc-icons/camera'))
+const NcRefreshCW = defineAsyncComponent(() => import('~icons/nc-icons/refresh-cw'))
+const NcBulb = defineAsyncComponent(() => import('~icons/nc-icons/bulb'))
+const NcSnow = defineAsyncComponent(() => import('~icons/nc-icons/snow'))
 // import NcProjectGray from '~icons/nc-icons/project-gray'
-import NcPhoneCall from '~icons/nc-icons/phone-call'
-import NcItalic from '~icons/nc-icons/italic'
-import NcBold from '~icons/nc-icons/bold'
-import NcUnderline from '~icons/nc-icons/underline'
-import NcLink from '~icons/nc-icons/link'
-import NcAtSign from '~icons/nc-icons/at-sign'
-import NcStrike from '~icons/nc-icons/strike-through'
-import NcCrop from '~icons/nc-icons/crop'
-import NcControlPanel from '~icons/nc-icons/control-panel'
-import NcHome from '~icons/nc-icons/home'
-import NcHome1 from '~icons/nc-icons/home1'
-import NcWorkspace from '~icons/nc-icons/workspace'
-import NcMegaPhone from '~icons/nc-icons/megaphone'
+const NcPhoneCall = defineAsyncComponent(() => import('~icons/nc-icons/phone-call'))
+const NcItalic = defineAsyncComponent(() => import('~icons/nc-icons/italic'))
+const NcBold = defineAsyncComponent(() => import('~icons/nc-icons/bold'))
+const NcUnderline = defineAsyncComponent(() => import('~icons/nc-icons/underline'))
+const NcLink = defineAsyncComponent(() => import('~icons/nc-icons/link'))
+const NcAtSign = defineAsyncComponent(() => import('~icons/nc-icons/at-sign'))
+const NcStrike = defineAsyncComponent(() => import('~icons/nc-icons/strike-through'))
+const NcCrop = defineAsyncComponent(() => import('~icons/nc-icons/crop'))
+const NcControlPanel = defineAsyncComponent(() => import('~icons/nc-icons/control-panel'))
+const NcHome = defineAsyncComponent(() => import('~icons/nc-icons/home'))
+const NcHome1 = defineAsyncComponent(() => import('~icons/nc-icons/home1'))
+const NcWorkspace = defineAsyncComponent(() => import('~icons/nc-icons/workspace'))
+const NcMegaPhone = defineAsyncComponent(() => import('~icons/nc-icons/megaphone'))
 
-import NcCellBarcode from '~icons/nc-icons/cell-barcode'
-import NcCellCheckbox from '~icons/nc-icons/cell-checkbox'
-import NcCellDate from '~icons/nc-icons/cell-date'
-import NcCellYear from '~icons/nc-icons/cell-year'
-import NcCellEmail from '~icons/nc-icons/cell-email'
-import NcCellFormula from '~icons/nc-icons/cell-formula'
-import NcCellCurrency from '~icons/nc-icons/cell-currency'
-import NcCellDatetime from '~icons/nc-icons/cell-datetime'
-import NcCellDb from '~icons/nc-icons/cell-db'
-import NcCellDecimal from '~icons/nc-icons/cell-decimal'
-import NcCellDuration from '~icons/nc-icons/cell-duration'
-import NcCellGeometry from '~icons/nc-icons/cell-geometry'
-import NcCellJson from '~icons/nc-icons/cell-json'
-import NcCellLinks from '~icons/nc-icons/cell-link'
-import NcCellLongText from '~icons/nc-icons/cell-longtext'
-import NcCellLookup from '~icons/nc-icons/cell-lookup'
-import NcCellMultiSelect from '~icons/nc-icons/cell-multiselect'
-import NcCellAutoNumber from '~icons/nc-icons/cell-auto-number'
-import NcCellNumber from '~icons/nc-icons/cell-number'
-import NcCellPercent from '~icons/nc-icons/cell-percentage'
-import NcCellPhone from '~icons/nc-icons/cell-phone'
-import NcCellQrCode from '~icons/nc-icons/cell-qrcode'
-import NcCellRating from '~icons/nc-icons/cell-rating'
-import NcCellRollup from '~icons/nc-icons/cell-rollup'
-import NcCellSingleSelect from '~icons/nc-icons/cell-select'
-import NcCellText from '~icons/nc-icons/cell-text'
-import NcCellTime from '~icons/nc-icons/cell-time'
-import NcCellUrl from '~icons/nc-icons/cell-url'
-import NcCellUser from '~icons/nc-icons/cell-user'
-import NcCellSystemDate from '~icons/nc-icons/system-date'
-import NcCellSystemKey from '~icons/nc-icons/system-key'
-import NcCellSystemUser from '~icons/nc-icons/system-user'
-import NcCellSystemText from '~icons/nc-icons/system-text'
-import NcCellAttachment from '~icons/nc-icons/cell-attachment'
-import NcCellButton from '~icons/nc-icons/cell-button'
-import NcCellAiButton from '~icons/nc-icons/cell-ai-button'
-import NcCellAi from '~icons/nc-icons/cell-ai'
-import NcCellColour from '~icons/nc-icons/cell-colour'
-import NcCellUuid from '~icons/nc-icons/cell-uuid'
+const NcCellBarcode = defineAsyncComponent(() => import('~icons/nc-icons/cell-barcode'))
+const NcCellCheckbox = defineAsyncComponent(() => import('~icons/nc-icons/cell-checkbox'))
+const NcCellDate = defineAsyncComponent(() => import('~icons/nc-icons/cell-date'))
+const NcCellYear = defineAsyncComponent(() => import('~icons/nc-icons/cell-year'))
+const NcCellEmail = defineAsyncComponent(() => import('~icons/nc-icons/cell-email'))
+const NcCellFormula = defineAsyncComponent(() => import('~icons/nc-icons/cell-formula'))
+const NcCellCurrency = defineAsyncComponent(() => import('~icons/nc-icons/cell-currency'))
+const NcCellDatetime = defineAsyncComponent(() => import('~icons/nc-icons/cell-datetime'))
+const NcCellDb = defineAsyncComponent(() => import('~icons/nc-icons/cell-db'))
+const NcCellDecimal = defineAsyncComponent(() => import('~icons/nc-icons/cell-decimal'))
+const NcCellDuration = defineAsyncComponent(() => import('~icons/nc-icons/cell-duration'))
+const NcCellGeometry = defineAsyncComponent(() => import('~icons/nc-icons/cell-geometry'))
+const NcCellJson = defineAsyncComponent(() => import('~icons/nc-icons/cell-json'))
+const NcCellLinks = defineAsyncComponent(() => import('~icons/nc-icons/cell-link'))
+const NcCellLongText = defineAsyncComponent(() => import('~icons/nc-icons/cell-longtext'))
+const NcCellLookup = defineAsyncComponent(() => import('~icons/nc-icons/cell-lookup'))
+const NcCellMultiSelect = defineAsyncComponent(() => import('~icons/nc-icons/cell-multiselect'))
+const NcCellAutoNumber = defineAsyncComponent(() => import('~icons/nc-icons/cell-auto-number'))
+const NcCellNumber = defineAsyncComponent(() => import('~icons/nc-icons/cell-number'))
+const NcCellPercent = defineAsyncComponent(() => import('~icons/nc-icons/cell-percentage'))
+const NcCellPhone = defineAsyncComponent(() => import('~icons/nc-icons/cell-phone'))
+const NcCellQrCode = defineAsyncComponent(() => import('~icons/nc-icons/cell-qrcode'))
+const NcCellRating = defineAsyncComponent(() => import('~icons/nc-icons/cell-rating'))
+const NcCellRollup = defineAsyncComponent(() => import('~icons/nc-icons/cell-rollup'))
+const NcCellSingleSelect = defineAsyncComponent(() => import('~icons/nc-icons/cell-select'))
+const NcCellText = defineAsyncComponent(() => import('~icons/nc-icons/cell-text'))
+const NcCellTime = defineAsyncComponent(() => import('~icons/nc-icons/cell-time'))
+const NcCellUrl = defineAsyncComponent(() => import('~icons/nc-icons/cell-url'))
+const NcCellUser = defineAsyncComponent(() => import('~icons/nc-icons/cell-user'))
+const NcCellSystemDate = defineAsyncComponent(() => import('~icons/nc-icons/system-date'))
+const NcCellSystemKey = defineAsyncComponent(() => import('~icons/nc-icons/system-key'))
+const NcCellSystemUser = defineAsyncComponent(() => import('~icons/nc-icons/system-user'))
+const NcCellSystemText = defineAsyncComponent(() => import('~icons/nc-icons/system-text'))
+const NcCellAttachment = defineAsyncComponent(() => import('~icons/nc-icons/cell-attachment'))
+const NcCellButton = defineAsyncComponent(() => import('~icons/nc-icons/cell-button'))
+const NcCellAiButton = defineAsyncComponent(() => import('~icons/nc-icons/cell-ai-button'))
+const NcCellAi = defineAsyncComponent(() => import('~icons/nc-icons/cell-ai'))
+const NcCellColour = defineAsyncComponent(() => import('~icons/nc-icons/cell-colour'))
+const NcCellUuid = defineAsyncComponent(() => import('~icons/nc-icons/cell-uuid'))
 
-import NcCircleCheck from '~icons/nc-icons/circle-check'
-import OnetoOneIcon from '~icons/nc-icons/onetoone'
+const NcCircleCheck = defineAsyncComponent(() => import('~icons/nc-icons/circle-check'))
+const OnetoOneIcon = defineAsyncComponent(() => import('~icons/nc-icons/onetoone'))
 
-import NcDiscord from '~icons/nc-icons/discord'
-import NcReddit from '~icons/nc-icons/reddit'
-import NcTwitter from '~icons/nc-icons/twitter'
+const NcDiscord = defineAsyncComponent(() => import('~icons/nc-icons/discord'))
+const NcReddit = defineAsyncComponent(() => import('~icons/nc-icons/reddit'))
+const NcTwitter = defineAsyncComponent(() => import('~icons/nc-icons/twitter'))
 
-import NcFile from '~icons/nc-icons/file'
-import NcFileBig from '~icons/nc-icons/file-big'
-import NcSettings from '~icons/nc-icons/settings'
-import NcHelp from '~icons/nc-icons/help'
-import NcAlertTriangle from '~icons/nc-icons/alert-triangle'
-import NcAudit from '~icons/nc-icons/audit'
-import NcAuditNew from '~icons/nc-icons-v2/audit-new'
-import NcMessageCircle from '~icons/nc-icons/message-circle'
-import NcKey from '~icons/nc-icons/key'
+const NcFile = defineAsyncComponent(() => import('~icons/nc-icons/file'))
+const NcFileBig = defineAsyncComponent(() => import('~icons/nc-icons/file-big'))
+const NcSettings = defineAsyncComponent(() => import('~icons/nc-icons/settings'))
+const NcHelp = defineAsyncComponent(() => import('~icons/nc-icons/help'))
+const NcAlertTriangle = defineAsyncComponent(() => import('~icons/nc-icons/alert-triangle'))
+const NcAudit = defineAsyncComponent(() => import('~icons/nc-icons/audit'))
+const NcAuditNew = defineAsyncComponent(() => import('~icons/nc-icons-v2/audit-new'))
+const NcMessageCircle = defineAsyncComponent(() => import('~icons/nc-icons/message-circle'))
+const NcKey = defineAsyncComponent(() => import('~icons/nc-icons/key'))
 
-import NcMinimize from '~icons/nc-icons/minimize'
-import NcMinimizeAll from '~icons/nc-icons/minimize-all'
-import NcMaximize from '~icons/nc-icons/maximize'
-import NcMaximizeAll from '~icons/nc-icons/maximize-all'
-import NcDrag from '~icons/nc-icons/drag'
-import NcRefresh from '~icons/nc-icons/refresh'
-import NcPlay from '~icons/nc-icons/play'
-import GoogleDocs from '~icons/nc-icons/google-docs'
-import NcGlobe from '~icons/nc-icons/globe'
-import NcIntegration from '~icons/nc-icons/integration'
-import NcGitCommit from '~icons/nc-icons/git-commit'
-import NcCircle from '~icons/nc-icons/circle'
-import NcServer1 from '~icons/nc-icons/server1'
-import NcThumbsUpOutline from '~icons/nc-icons/thumbs-up-outline'
-import NcNocoDB from '~icons/nc-icons/nocodb'
-import NcNocoDB1 from '~icons/nc-icons/nocodb1'
-import NcNocoDB1Dark from '~icons/nc-icons/nocodb1-dark'
-import NcNocoDBSquarePuck from '~icons/nc-icons/nocodb-square-puck'
+const NcMinimize = defineAsyncComponent(() => import('~icons/nc-icons/minimize'))
+const NcMinimizeAll = defineAsyncComponent(() => import('~icons/nc-icons/minimize-all'))
+const NcMaximize = defineAsyncComponent(() => import('~icons/nc-icons/maximize'))
+const NcMaximizeAll = defineAsyncComponent(() => import('~icons/nc-icons/maximize-all'))
+const NcDrag = defineAsyncComponent(() => import('~icons/nc-icons/drag'))
+const NcRefresh = defineAsyncComponent(() => import('~icons/nc-icons/refresh'))
+const NcPlay = defineAsyncComponent(() => import('~icons/nc-icons/play'))
+const GoogleDocs = defineAsyncComponent(() => import('~icons/nc-icons/google-docs'))
+const NcGlobe = defineAsyncComponent(() => import('~icons/nc-icons/globe'))
+const NcIntegration = defineAsyncComponent(() => import('~icons/nc-icons/integration'))
+const NcGitCommit = defineAsyncComponent(() => import('~icons/nc-icons/git-commit'))
+const NcCircle = defineAsyncComponent(() => import('~icons/nc-icons/circle'))
+const NcServer1 = defineAsyncComponent(() => import('~icons/nc-icons/server1'))
+const NcThumbsUpOutline = defineAsyncComponent(() => import('~icons/nc-icons/thumbs-up-outline'))
+const NcNocoDB = defineAsyncComponent(() => import('~icons/nc-icons/nocodb'))
+const NcNocoDB1 = defineAsyncComponent(() => import('~icons/nc-icons/nocodb1'))
+const NcNocoDB1Dark = defineAsyncComponent(() => import('~icons/nc-icons/nocodb1-dark'))
+const NcNocoDBSquarePuck = defineAsyncComponent(() => import('~icons/nc-icons/nocodb-square-puck'))
 
 // Sync data
-import NcAppleSolid from '~icons/nc-icons/apple_solid'
-import NcAsana from '~icons/nc-icons/asana'
-import NcBox from '~icons/nc-icons/box'
-import NcGithubSolid from '~icons/nc-icons/github_solid'
-import NcGitlab from '~icons/nc-icons/gitlab'
-import NcGoogleCalendar from '~icons/nc-icons/google_calendar'
-import NcGoogleSheet from '~icons/nc-icons/google_sheet'
-import NcGoogleDrive from '~icons/nc-icons/google-drive'
-import NcHubspot from '~icons/nc-icons/hubspot'
-import NcJira from '~icons/nc-icons/jira'
-import NcLinear from '~icons/nc-icons-v2/linear'
-import NcMailchimp from '~icons/nc-icons/mailchimp'
-import NcMicrosoftAccess from '~icons/nc-icons/microsoft_access'
-import NcMicrosoftExcel from '~icons/nc-icons/microsoft_excel'
-import NcMicrosoftOutlook from '~icons/nc-icons/microsoft_outlook'
-import NcMiro from '~icons/nc-icons/miro'
-import NcSalesforce from '~icons/nc-icons/salesforce'
-import NcSnowflake from '~icons/nc-icons/snowflake'
-import NcStripe from '~icons/nc-icons/stripe'
-import NcSurveyMonkey from '~icons/nc-icons/survey_monkey'
-import NcTableau from '~icons/nc-icons/tableau'
-import NcTrello from '~icons/nc-icons/trello'
-import NcTypeform from '~icons/nc-icons/typeform'
-import NcWorkday from '~icons/nc-icons/workday'
-import NcZendesk from '~icons/nc-icons/zendesk'
-import NcFreshdesk from '~icons/nc-icons/freshdesk'
+const NcAppleSolid = defineAsyncComponent(() => import('~icons/nc-icons/apple_solid'))
+const NcAsana = defineAsyncComponent(() => import('~icons/nc-icons/asana'))
+const NcBox = defineAsyncComponent(() => import('~icons/nc-icons/box'))
+const NcGithubSolid = defineAsyncComponent(() => import('~icons/nc-icons/github_solid'))
+const NcGitlab = defineAsyncComponent(() => import('~icons/nc-icons/gitlab'))
+const NcGoogleCalendar = defineAsyncComponent(() => import('~icons/nc-icons/google_calendar'))
+const NcGoogleSheet = defineAsyncComponent(() => import('~icons/nc-icons/google_sheet'))
+const NcGoogleDrive = defineAsyncComponent(() => import('~icons/nc-icons/google-drive'))
+const NcHubspot = defineAsyncComponent(() => import('~icons/nc-icons/hubspot'))
+const NcJira = defineAsyncComponent(() => import('~icons/nc-icons/jira'))
+const NcLinear = defineAsyncComponent(() => import('~icons/nc-icons-v2/linear'))
+const NcMailchimp = defineAsyncComponent(() => import('~icons/nc-icons/mailchimp'))
+const NcMicrosoftAccess = defineAsyncComponent(() => import('~icons/nc-icons/microsoft_access'))
+const NcMicrosoftExcel = defineAsyncComponent(() => import('~icons/nc-icons/microsoft_excel'))
+const NcMicrosoftOutlook = defineAsyncComponent(() => import('~icons/nc-icons/microsoft_outlook'))
+const NcMiro = defineAsyncComponent(() => import('~icons/nc-icons/miro'))
+const NcSalesforce = defineAsyncComponent(() => import('~icons/nc-icons/salesforce'))
+const NcSnowflake = defineAsyncComponent(() => import('~icons/nc-icons/snowflake'))
+const NcStripe = defineAsyncComponent(() => import('~icons/nc-icons/stripe'))
+const NcSurveyMonkey = defineAsyncComponent(() => import('~icons/nc-icons/survey_monkey'))
+const NcTableau = defineAsyncComponent(() => import('~icons/nc-icons/tableau'))
+const NcTrello = defineAsyncComponent(() => import('~icons/nc-icons/trello'))
+const NcTypeform = defineAsyncComponent(() => import('~icons/nc-icons/typeform'))
+const NcWorkday = defineAsyncComponent(() => import('~icons/nc-icons/workday'))
+const NcZendesk = defineAsyncComponent(() => import('~icons/nc-icons/zendesk'))
+const NcFreshdesk = defineAsyncComponent(() => import('~icons/nc-icons/freshdesk'))
 
-import NcBookOpen from '~icons/nc-icons/book-open'
-import NcCircleCheckSolid from '~icons/nc-icons/check-circle-solid'
-import NcAlertTriangleSolid from '~icons/nc-icons/alert-triangle-solid'
-import NcMail from '~icons/nc-icons/mail'
-import NcSlack from '~icons/nc-icons/slack'
-import NcMicrosoftTeams from '~icons/nc-icons/microsoft-teams'
-import NcMattermost from '~icons/nc-icons/mattermost'
-import NcTwilio from '~icons/nc-icons/twilio'
-import NcWhatsapp from '~icons/nc-icons/whatsapp'
-import NcWhatsappSolid from '~icons/nc-icons/whatsapp-solid'
-import NcMCP from '~icons/nc-icons/mcp'
+const NcBookOpen = defineAsyncComponent(() => import('~icons/nc-icons/book-open'))
+const NcCircleCheckSolid = defineAsyncComponent(() => import('~icons/nc-icons/check-circle-solid'))
+const NcAlertTriangleSolid = defineAsyncComponent(() => import('~icons/nc-icons/alert-triangle-solid'))
+const NcMail = defineAsyncComponent(() => import('~icons/nc-icons/mail'))
+const NcSlack = defineAsyncComponent(() => import('~icons/nc-icons/slack'))
+const NcMicrosoftTeams = defineAsyncComponent(() => import('~icons/nc-icons/microsoft-teams'))
+const NcMattermost = defineAsyncComponent(() => import('~icons/nc-icons/mattermost'))
+const NcTwilio = defineAsyncComponent(() => import('~icons/nc-icons/twilio'))
+const NcWhatsapp = defineAsyncComponent(() => import('~icons/nc-icons/whatsapp'))
+const NcWhatsappSolid = defineAsyncComponent(() => import('~icons/nc-icons/whatsapp-solid'))
+const NcMCP = defineAsyncComponent(() => import('~icons/nc-icons/mcp'))
 
-import NcDollerSign from '~icons/nc-icons/doller-sign'
-import NcMultiFile from '~icons/nc-icons/multi-file'
-import NcHeart from '~icons/nc-icons/heart'
-import NcSave from '~icons/nc-icons/save'
+const NcDollerSign = defineAsyncComponent(() => import('~icons/nc-icons/doller-sign'))
+const NcMultiFile = defineAsyncComponent(() => import('~icons/nc-icons/multi-file'))
+const NcHeart = defineAsyncComponent(() => import('~icons/nc-icons/heart'))
+const NcSave = defineAsyncComponent(() => import('~icons/nc-icons/save'))
 
-import NcMySql from '~icons/logos/mysql-icon'
-import NcPostgreSql from '~icons/nc-icons/postgresql'
-import NcSqlServer from '~icons/nc-icons/sql-server'
-import NcDataBricks from '~icons/nc-icons/data-bricks'
-import NcMssqlServer from '~icons/nc-icons/mssql-server'
-import NcOracle from '~icons/nc-icons/oracle'
-import NcGmail from '~icons/nc-icons/gmail'
-import NcTelegram from '~icons/nc-icons/telegram'
-import NcMicrosoftDynamics365 from '~icons/nc-icons/microsoft-dynamics-365'
-import NcPipedrive from '~icons/nc-icons/pipedrive'
-import NcZohoCrm from '~icons/nc-icons/zoho-crm'
-import NcGreenhouse from '~icons/nc-icons/greenhouse'
-import NcLever from '~icons/nc-icons/lever'
-import NcBitBucket from '~icons/nc-icons/bit-bucket'
-import NcQuickbooks from '~icons/nc-icons/quickbooks'
-import NcIntercom from '~icons/nc-icons/intercom'
-import NcDropbox from '~icons/nc-icons/dropbox'
-import NcOpenai from '~icons/nc-icons/openai'
-import NcClaude from '~icons/nc-icons/claude'
-import NcOllama from '~icons/nc-icons/ollama'
-import NcGroq from '~icons/nc-icons/groq'
-import NcPosthog from '~icons/nc-icons/posthog'
-import NcNocodbPg from '~icons/nc-icons/nocodb-pg'
-import NcStopCircle from '~icons/nc-icons/stop-circle'
-import NcEnter from '~icons/nc-icons/enter'
-import NcAmazonAws from '~icons/nc-icons/amazon_aws'
+const NcMySql = defineAsyncComponent(() => import('~icons/logos/mysql-icon'))
+const NcPostgreSql = defineAsyncComponent(() => import('~icons/nc-icons/postgresql'))
+const NcSqlServer = defineAsyncComponent(() => import('~icons/nc-icons/sql-server'))
+const NcDataBricks = defineAsyncComponent(() => import('~icons/nc-icons/data-bricks'))
+const NcMssqlServer = defineAsyncComponent(() => import('~icons/nc-icons/mssql-server'))
+const NcOracle = defineAsyncComponent(() => import('~icons/nc-icons/oracle'))
+const NcGmail = defineAsyncComponent(() => import('~icons/nc-icons/gmail'))
+const NcTelegram = defineAsyncComponent(() => import('~icons/nc-icons/telegram'))
+const NcMicrosoftDynamics365 = defineAsyncComponent(() => import('~icons/nc-icons/microsoft-dynamics-365'))
+const NcPipedrive = defineAsyncComponent(() => import('~icons/nc-icons/pipedrive'))
+const NcZohoCrm = defineAsyncComponent(() => import('~icons/nc-icons/zoho-crm'))
+const NcGreenhouse = defineAsyncComponent(() => import('~icons/nc-icons/greenhouse'))
+const NcLever = defineAsyncComponent(() => import('~icons/nc-icons/lever'))
+const NcBitBucket = defineAsyncComponent(() => import('~icons/nc-icons/bit-bucket'))
+const NcQuickbooks = defineAsyncComponent(() => import('~icons/nc-icons/quickbooks'))
+const NcIntercom = defineAsyncComponent(() => import('~icons/nc-icons/intercom'))
+const NcDropbox = defineAsyncComponent(() => import('~icons/nc-icons/dropbox'))
+const NcOpenai = defineAsyncComponent(() => import('~icons/nc-icons/openai'))
+const NcClaude = defineAsyncComponent(() => import('~icons/nc-icons/claude'))
+const NcOllama = defineAsyncComponent(() => import('~icons/nc-icons/ollama'))
+const NcGroq = defineAsyncComponent(() => import('~icons/nc-icons/groq'))
+const NcPosthog = defineAsyncComponent(() => import('~icons/nc-icons/posthog'))
+const NcNocodbPg = defineAsyncComponent(() => import('~icons/nc-icons/nocodb-pg'))
+const NcStopCircle = defineAsyncComponent(() => import('~icons/nc-icons/stop-circle'))
+const NcEnter = defineAsyncComponent(() => import('~icons/nc-icons/enter'))
+const NcAmazonAws = defineAsyncComponent(() => import('~icons/nc-icons/amazon_aws'))
 
 // Buttons Icons V2
 
-import NcColumnsIcon from '~icons/nc-icons-v2/columns.svg'
-import NcTabsIcon from '~icons/nc-icons-v2/tabs.svg'
-import NcSquareChevronDownIcon from '~icons/nc-icons-v2/square-chevron-down.svg'
-import NcUnderlineIcon from '~icons/nc-icons-v2/underline.svg'
-import NcGridIcon from '~icons/nc-icons-v2/grid.svg'
-import NcTriangleIcon from '~icons/nc-icons-v2/triangle.svg'
-import NcSearchIcon from '~icons/nc-icons-v2/search.svg'
-import NcVolume2Icon from '~icons/nc-icons-v2/volume-2.svg'
-import NcArrowUpCircleIcon from '~icons/nc-icons-v2/arrow-up-circle.svg'
-import NcArrowUpCircleSolidIcon from '~icons/nc-icons-v2/arrow-up-circle-solid.svg'
-import NcPauseCircleIcon from '~icons/nc-icons-v2/pause-circle.svg'
-import NcCheckSquareIcon from '~icons/nc-icons-v2/check-square.svg'
-import NcArrowDownIcon from '~icons/nc-icons-v2/arrow-down.svg'
-import NcCornerRightUpIcon from '~icons/nc-icons-v2/corner-right-up.svg'
-import NcChevronsRightIcon from '~icons/nc-icons-v2/chevrons-right.svg'
-import NcListIcon from '~icons/nc-icons-v2/list.svg'
-import NcListEndIcon from '~icons/nc-icons-v2/list-end.svg'
-import NcWandSparklesIcon from '~icons/nc-icons-v2/wand-sparkles.svg'
-import NcUpgradeSparkleIcon from '~icons/nc-icons-v2/upgrade-sparkle.svg'
-import NcNumberListIcon from '~icons/nc-icons-v2/number-list.svg'
-import NcCheckListIcon from '~icons/nc-icons-v2/check-list.svg'
-import NcChevronsDownIcon from '~icons/nc-icons-v2/chevrons-down.svg'
-import NcCornerUpRightIcon from '~icons/nc-icons-v2/corner-up-right.svg'
-import NcTargetIcon from '~icons/nc-icons-v2/target.svg'
-import NcScissorsIcon from '~icons/nc-icons-v2/scissors.svg'
-import NcMinimize2Icon from '~icons/nc-icons-v2/minimize-2.svg'
-import NcPlayCircleIcon from '~icons/nc-icons-v2/play-circle.svg'
-import NcCrosshairIcon from '~icons/nc-icons-v2/crosshair.svg'
-import NcAirplayIcon from '~icons/nc-icons-v2/airplay.svg'
-import NcXOctagonIcon from '~icons/nc-icons-v2/x-octagon.svg'
-import NcRepeatIcon from '~icons/nc-icons-v2/repeat.svg'
-import NcEdit3Icon from '~icons/nc-icons-v2/edit-3.svg'
-import NcVolume1Icon from '~icons/nc-icons-v2/volume-1.svg'
-import NcToggleRightIcon from '~icons/nc-icons-v2/toggle-right.svg'
-import NcUserIcon from '~icons/nc-icons-v2/user.svg'
-import NcFileMinusIcon from '~icons/nc-icons-v2/file-minus.svg'
-import NcXCircleIcon from '~icons/nc-icons-v2/x-circle.svg'
-import NcCircleIcon from '~icons/nc-icons-v2/circle.svg'
-import NcPhoneMissedIcon from '~icons/nc-icons-v2/phone-missed.svg'
-import NcEdit2Icon from '~icons/nc-icons-v2/edit-2.svg'
-import NcCornerLeftUpIcon from '~icons/nc-icons-v2/corner-left-up.svg'
-import NcHomeIcon from '~icons/nc-icons-v2/home.svg'
-import NcHomeFilledIcon from '~icons/nc-icons-v2/home-filled.svg'
-import NcTableOutlineIcon from '~icons/nc-icons-v2/table-outline.svg'
-import NcTableFilledIcon from '~icons/nc-icons-v2/table-filled.svg'
-import NcTableIcon from '~icons/nc-icons-v2/nc-table.svg'
-import NcAutomationsFilledIcon from '~icons/nc-icons-v2/automations-filled.svg'
-import NcGitlabIcon from '~icons/nc-icons-v2/gitlab.svg'
-import NcSmartphoneIcon from '~icons/nc-icons-v2/smartphone.svg'
-import NcMoreHorizontalIcon from '~icons/nc-icons-v2/more-horizontal.svg'
-import NcSlidersIcon from '~icons/nc-icons-v2/sliders.svg'
-import NcArrowUpLeftIcon from '~icons/nc-icons-v2/arrow-up-left.svg'
-import NcChevronDownIcon from '~icons/nc-icons-v2/chevron-down.svg'
-import NcHexagonIcon from '~icons/nc-icons-v2/hexagon.svg'
-import NcGithubIcon from '~icons/nc-icons-v2/github.svg'
-import NcCropIcon from '~icons/nc-icons-v2/crop.svg'
-import NcBriefcaseIcon from '~icons/nc-icons-v2/briefcase.svg'
-import NcRotateCwIcon from '~icons/nc-icons-v2/rotate-cw.svg'
-import NcInboxIcon from '~icons/nc-icons-v2/inbox.svg'
-import NcAlignJustifyIcon from '~icons/nc-icons-v2/align-justify.svg'
-import NcPlusSquareIcon from '~icons/nc-icons-v2/plus-square.svg'
-import NcPowerIcon from '~icons/nc-icons-v2/power.svg'
-import NcDatabaseIcon2 from '~icons/nc-icons-v2/database.svg'
-import NcCameraOffIcon from '~icons/nc-icons-v2/camera-off.svg'
-import NcToggleLeftIcon from '~icons/nc-icons-v2/toggle-left.svg'
-import NcFileIcon from '~icons/nc-icons-v2/file.svg'
-import NcMessageCircleIcon from '~icons/nc-icons-v2/message-circle.svg'
-import NcTerminalIcon from '~icons/nc-icons-v2/terminal.svg'
-import NcMoveIcon from '~icons/nc-icons-v2/move.svg'
-import NcMoveHorizontalIcon from '~icons/nc-icons-v2/move-horizontal.svg'
-import NcMaximizeIcon from '~icons/nc-icons-v2/maximize.svg'
-import NcChevronUpIcon from '~icons/nc-icons-v2/chevron-up.svg'
-import NcArrowDownLeftIcon from '~icons/nc-icons-v2/arrow-down-left.svg'
-import NcFileTextIcon from '~icons/nc-icons-v2/file-text.svg'
-import NcFileTextSolidIcon from '~icons/nc-icons-v2/file-text-solid.svg'
-import NcDropletIcon from '~icons/nc-icons-v2/droplet.svg'
-import NcZapOffIcon from '~icons/nc-icons-v2/zap-off.svg'
-import NcXIcon from '~icons/nc-icons-v2/x.svg'
-import NcBarChartIcon from '~icons/nc-icons-v2/bar-chart.svg'
-import NcLockIcon from '~icons/nc-icons-v2/lock.svg'
-import NcLogInIcon from '~icons/nc-icons-v2/log-in.svg'
-import NcRefreshCwIcon from '~icons/nc-icons-v2/refresh-cw.svg'
-import NcChevronRightIcon from '~icons/nc-icons-v2/chevron-right.svg'
-import NcClipboardIcon from '~icons/nc-icons-v2/clipboard.svg'
-import NcPackageIcon from '~icons/nc-icons-v2/package.svg'
-import NcInstagramIcon from '~icons/nc-icons-v2/instagram.svg'
-import NcLinkIcon from '~icons/nc-icons-v2/link.svg'
-import NcVideoOffIcon from '~icons/nc-icons-v2/video-off.svg'
-import NcKeyIcon from '~icons/nc-icons-v2/key.svg'
-import NcCornerDownRightIcon from '~icons/nc-icons-v2/corner-down-right.svg'
-import NcArrowRightIcon from '~icons/nc-icons-v2/arrow-right.svg'
-import NcStopCircleIcon from '~icons/nc-icons-v2/stop-circle.svg'
-import NcLogOutIcon from '~icons/nc-icons-v2/log-out.svg'
-import NcArrowLeftCircleIcon from '~icons/nc-icons-v2/arrow-left-circle.svg'
-import NcBarChart2Icon from '~icons/nc-icons-v2/bar-chart-2.svg'
-import NcDonutChartIcon from '~icons/nc-icons-v2/donut-chart.svg'
-import NcScatterChartIcon from '~icons/nc-icons-v2/scatter-chart.svg'
-import NcTreemapChartIcon from '~icons/nc-icons-v2/treemap-chart.svg'
-import NcGitPullRequestIcon from '~icons/nc-icons-v2/git-pull-request.svg'
-import NcMinimizeIcon from '~icons/nc-icons-v2/minimize.svg'
-import NcMinusSquareIcon from '~icons/nc-icons-v2/minus-square.svg'
-import NcSettingsIcon from '~icons/nc-icons-v2/settings.svg'
-import NcCloudSnowIcon from '~icons/nc-icons-v2/cloud-snow.svg'
-import NcThumbsDownIcon from '~icons/nc-icons-v2/thumbs-down.svg'
-import NcTypeIcon from '~icons/nc-icons-v2/type.svg'
-import NcPhoneOutgoingIcon from '~icons/nc-icons-v2/phone-outgoing.svg'
-import NcPocketIcon from '~icons/nc-icons-v2/pocket.svg'
-import NcMailIcon from '~icons/nc-icons-v2/mail.svg'
-import NcShieldIcon from '~icons/nc-icons-v2/shield.svg'
-import NcDownloadIcon from '~icons/nc-icons-v2/download.svg'
-import NcPhoneForwardedIcon from '~icons/nc-icons-v2/phone-forwarded.svg'
-import NcCornerRightDownIcon from '~icons/nc-icons-v2/corner-right-down.svg'
-import NcBookOpenIcon from '~icons/nc-icons-v2/book-open.svg'
-import NcServerIcon from '~icons/nc-icons-v2/server.svg'
-import NcTvIcon from '~icons/nc-icons-v2/tv.svg'
-import NcSkipForwardIcon from '~icons/nc-icons-v2/skip-forward.svg'
-import NcVolumeIcon from '~icons/nc-icons-v2/volume.svg'
-import NcUserPlusIcon from '~icons/nc-icons-v2/user-plus.svg'
-import NcBatteryChargingIcon from '~icons/nc-icons-v2/battery-charging.svg'
-import NcLayersIcon from '~icons/nc-icons-v2/layers.svg'
-import NcSlashIcon from '~icons/nc-icons-v2/slash.svg'
-import NcRadioIcon from '~icons/nc-icons-v2/radio.svg'
-import NcBookIcon from '~icons/nc-icons-v2/book.svg'
-import NcUserMinusIcon from '~icons/nc-icons-v2/user-minus.svg'
-import NcBellIcon from '~icons/nc-icons-v2/bell.svg'
-import NcGitBranchIcon from '~icons/nc-icons-v2/git-branch.svg'
-import NcSandboxIcon from '~icons/nc-icons-v2/sandbox.svg'
-import NcSandboxPlusIcon from '~icons/nc-icons-v2/sandbox-plus.svg'
-import NcCodeIcon from '~icons/nc-icons-v2/code.svg'
-import NcCodeBlockIcon from '~icons/nc-icons-v2/code-block.svg'
-import NcCastIcon from '~icons/nc-icons-v2/cast.svg'
-import NcFlagIcon from '~icons/nc-icons-v2/flag.svg'
-import NcEyeOffIcon from '~icons/nc-icons-v2/eye-off.svg'
-import NcBatteryIcon from '~icons/nc-icons-v2/battery.svg'
-import NcDiscIcon from '~icons/nc-icons-v2/disc.svg'
-import NcFrownIcon from '~icons/nc-icons-v2/frown.svg'
-import NcToolIcon from '~icons/nc-icons-v2/tool.svg'
-import NcBoldIcon from '~icons/nc-icons-v2/bold.svg'
-import NcHashIcon from '~icons/nc-icons-v2/hash.svg'
-import NcShare2Icon from '~icons/nc-icons-v2/share-2.svg'
-import NcPlusIcon from '~icons/nc-icons-v2/plus.svg'
-import NcCheckIcon from '~icons/nc-icons-v2/check.svg'
-import NcRotateCcwIcon from '~icons/nc-icons-v2/rotate-ccw.svg'
-import NcUndoIcon from '~icons/nc-icons-v2/undo.svg'
-import NcRedoIcon from '~icons/nc-icons-v2/redo.svg'
-import NcHardDriveIcon from '~icons/nc-icons-v2/hard-drive.svg'
-import NcBluetoothIcon from '~icons/nc-icons-v2/bluetooth.svg'
-import NcPieChartIcon from '~icons/nc-icons-v2/pie-chart.svg'
-import NcRssIcon from '~icons/nc-icons-v2/rss.svg'
-import NcWifiIcon from '~icons/nc-icons-v2/wifi.svg'
-import NcCornerUpLeftIcon from '~icons/nc-icons-v2/corner-up-left.svg'
-import NcInfoIcon from '~icons/nc-icons-v2/info.svg'
-import NcUserXIcon from '~icons/nc-icons-v2/user-x.svg'
-import NcLoaderIcon from '~icons/nc-icons-v2/loader.svg'
-import NcRefreshCcwIcon from '~icons/nc-icons-v2/refresh-ccw.svg'
-import NcFolderPlusIcon from '~icons/nc-icons-v2/folder-plus.svg'
-import NcMicIcon from '~icons/nc-icons-v2/mic.svg'
-import NcCopyIcon from '~icons/nc-icons-v2/copy.svg'
-import NcZoomInIcon from '~icons/nc-icons-v2/zoom-in.svg'
-import NcArrowRightCircleIcon from '~icons/nc-icons-v2/arrow-right-circle.svg'
-import NcAlignRightIcon from '~icons/nc-icons-v2/align-right.svg'
-import NcImageIcon from '~icons/nc-icons-v2/image.svg'
-import NcMaximize2Icon from '~icons/nc-icons-v2/maximize-2.svg'
-import NcFullscreenIcon from '~icons/nc-icons-v2/fullscreen.svg'
-import NcCheckCircleIcon from '~icons/nc-icons-v2/check-circle.svg'
-import NcSaveIcon from '~icons/nc-icons-v2/save.svg'
-import NcSmileIcon from '~icons/nc-icons-v2/smile.svg'
-import NcNavigationIcon from '~icons/nc-icons-v2/navigation.svg'
-import NcPaperclipIcon from '~icons/nc-icons-v2/paperclip.svg'
-import NcLucideBold from '~icons/nc-icons-v2/lucide-bold.svg'
-import NcLucideItalic from '~icons/nc-icons-v2/lucide-italic.svg'
-import NcLucideUnderline from '~icons/nc-icons-v2/lucide-underline.svg'
-import NcLucideStrikethrough from '~icons/nc-icons-v2/lucide-strikethrough.svg'
-import NcLucideLink from '~icons/nc-icons-v2/lucide-link.svg'
-import NcLucideAtSign from '~icons/nc-icons-v2/lucide-at-sign.svg'
-import NcLucidePaperclip from '~icons/nc-icons-v2/lucide-paperclip.svg'
-import NcFastForwardIcon from '~icons/nc-icons-v2/fast-forward.svg'
-import NcXSquareIcon from '~icons/nc-icons-v2/x-square.svg'
-import NcAwardIcon from '~icons/nc-icons-v2/award.svg'
-import NcZoomOutIcon from '~icons/nc-icons-v2/zoom-out.svg'
-import NcBoxIcon from '~icons/nc-icons-v2/box.svg'
-import NcThumbsUpIcon from '~icons/nc-icons-v2/thumbs-up.svg'
-import NcPercentIcon from '~icons/nc-icons-v2/percent.svg'
-import NcSidebarIcon from '~icons/nc-icons-v2/sidebar.svg'
-import NcSquareIcon from '~icons/nc-icons-v2/square.svg'
-import NcPlayIcon from '~icons/nc-icons-v2/play.svg'
-import NcGitCommitIcon from '~icons/nc-icons-v2/git-commit.svg'
-import NcSendIcon from '~icons/nc-icons-v2/send.svg'
-import NcPhoneCallIcon from '~icons/nc-icons-v2/phone-call.svg'
-import NcCameraIcon from '~icons/nc-icons-v2/camera.svg'
-import NcLink2Icon from '~icons/nc-icons-v2/link-2.svg'
-import NcPrinterIcon from '~icons/nc-icons-v2/printer.svg'
-import NcFolderMinusIcon from '~icons/nc-icons-v2/folder-minus.svg'
-import NcArrowUpRightIcon from '~icons/nc-icons-v2/arrow-up-right.svg'
-import NcPenToolIcon from '~icons/nc-icons-v2/pen-tool.svg'
-import NcAtSignIcon from '~icons/nc-icons-v2/at-sign.svg'
-import NcTrashIcon from '~icons/nc-icons-v2/trash.svg'
-import NcHistoryIcon from '~icons/nc-icons-v2/history.svg'
-import NcWifiOffIcon from '~icons/nc-icons-v2/wifi-off.svg'
-import NcCornerLeftDownIcon from '~icons/nc-icons-v2/corner-left-down.svg'
-import NcDollarSignIcon from '~icons/nc-icons-v2/dollar-sign.svg'
-import NcStarIcon from '~icons/nc-icons-v2/star.svg'
-import NcCloudOffIcon from '~icons/nc-icons-v2/cloud-off.svg'
-import NcMessageSquareIcon from '~icons/nc-icons-v2/message-square.svg'
-import NcMessageSquare1OutlineIcon from '~icons/nc-icons-v2/message-square1-outline.svg'
-import NcMessageSquare1SolidIcon from '~icons/nc-icons-v2/message-square1-solid.svg'
-import NcEditIcon from '~icons/nc-icons-v2/edit.svg'
-import NcAlertCircleIcon from '~icons/nc-icons-v2/alert-circle.svg'
-import NcAlertCircleFilledIcon from '~icons/nc-icons-v2/alert-circle-filled.svg'
-import NcChevronsUpIcon from '~icons/nc-icons-v2/chevrons-up.svg'
-import NcUploadCloudIcon from '~icons/nc-icons-v2/upload-cloud.svg'
-import NcYoutubeIcon from '~icons/nc-icons-v2/youtube.svg'
-import NcUnlockIcon from '~icons/nc-icons-v2/unlock.svg'
-import NcCompassIcon from '~icons/nc-icons-v2/compass.svg'
-import NcPlusCircleIcon from '~icons/nc-icons-v2/plus-circle.svg'
-import NcCreditCardIcon from '~icons/nc-icons-v2/credit-card.svg'
-import NcTrash2Icon from '~icons/nc-icons-v2/trash-2.svg'
-import NcSkipBackIcon from '~icons/nc-icons-v2/skip-back.svg'
-import NcFilePlusIcon from '~icons/nc-icons-v2/file-plus.svg'
-import NcDeleteIcon from '~icons/nc-icons-v2/delete.svg'
-import NcCommandIcon from '~icons/nc-icons-v2/command.svg'
-import NcClockIcon from '~icons/nc-icons-v2/clock.svg'
-import NcOctagonIcon from '~icons/nc-icons-v2/octagon.svg'
-import NcPhoneIcon from '~icons/nc-icons-v2/phone.svg'
-import NcEyeIcon from '~icons/nc-icons-v2/eye.svg'
-import NcPhoneOffIcon from '~icons/nc-icons-v2/phone-off.svg'
-import NcExternalLinkIcon from '~icons/nc-icons-v2/external-link.svg'
-import NcZapIcon from '~icons/nc-icons-v2/zap.svg'
-import NcAgentIcon from '~icons/nc-icons-v2/agent.svg'
-import NcMoreVerticalIcon from '~icons/nc-icons-v2/more-vertical.svg'
-import NcMicOffIcon from '~icons/nc-icons-v2/mic-off.svg'
-import NcShareIcon from '~icons/nc-icons-v2/share.svg'
-import NcArrowUpIcon from '~icons/nc-icons-v2/arrow-up.svg'
-import NcArrowUpDownIcon from '~icons/nc-icons-v2/arrow-up-down.svg'
-import NcBellOffIcon from '~icons/nc-icons-v2/bell-off.svg'
-import NcLinkedinIcon from '~icons/nc-icons-v2/linkedin.svg'
-import NcVideoIcon from '~icons/nc-icons-v2/video.svg'
-import NcActivityIcon from '~icons/nc-icons-v2/activity.svg'
-import NcMapPinIcon from '~icons/nc-icons-v2/map-pin.svg'
-import NcPinIcon from '~icons/nc-icons-v2/pin.svg'
-import NcPinOffIcon from '~icons/nc-icons-v2/pin-off.svg'
-import NcFilterIcon from '~icons/nc-icons-v2/filter.svg'
-import NcPhoneIncomingIcon from '~icons/nc-icons-v2/phone-incoming.svg'
-import NcItalicIcon from '~icons/nc-icons-v2/italic.svg'
-import NcChevronsLeftIcon from '~icons/nc-icons-v2/chevrons-left.svg'
-import NcCalendarIcon from '~icons/nc-icons-v2/calendar.svg'
-import NcGlobeIcon from '~icons/nc-icons-v2/globe.svg'
-import NcArrowLeftIcon from '~icons/nc-icons-v2/arrow-left.svg'
-import NcAlignCenterIcon from '~icons/nc-icons-v2/align-center.svg'
-import NcMinusCircleIcon from '~icons/nc-icons-v2/minus-circle.svg'
-import NcArrowDownRightIcon from '~icons/nc-icons-v2/arrow-down-right.svg'
-import NcVolumeXIcon from '~icons/nc-icons-v2/volume-x.svg'
-import NcCloudIcon from '~icons/nc-icons-v2/cloud.svg'
-import NcDownloadCloudIcon from '~icons/nc-icons-v2/download-cloud.svg'
-import NcShuffleIcon from '~icons/nc-icons-v2/shuffle.svg'
-import NcRewindIcon from '~icons/nc-icons-v2/rewind.svg'
-import NcUploadIcon from '~icons/nc-icons-v2/upload.svg'
-import NcTrendingDownIcon from '~icons/nc-icons-v2/trending-down.svg'
-import NcPauseIcon from '~icons/nc-icons-v2/pause.svg'
-import NcArrowDownCircleIcon from '~icons/nc-icons-v2/arrow-down-circle.svg'
-import NcBookmarkIcon from '~icons/nc-icons-v2/bookmark.svg'
-import NcBookmarkSolidIcon from '~icons/nc-icons-v2/bookmark-solid.svg'
-import NcAlertTriangleIcon from '~icons/nc-icons-v2/alert-triangle.svg'
-import NcUserCheckIcon from '~icons/nc-icons-v2/user-check.svg'
-import NcTabletIcon from '~icons/nc-icons-v2/tablet.svg'
-import NcAlertOctagonIcon from '~icons/nc-icons-v2/alert-octagon.svg'
-import NcMenuIcon from '~icons/nc-icons-v2/menu.svg'
-import NcChromeIcon from '~icons/nc-icons-v2/chrome.svg'
-import NcFolderIcon from '~icons/nc-icons-v2/folder.svg'
-import NcFolderClosedIcon from '~icons/nc-icons-v2/folder-closed.svg'
-import NcFolderOpenIcon from '~icons/nc-icons-v2/folder-open.svg'
-import NcPaletteIcon from '~icons/nc-icons-v2/palette.svg'
-import NcUsersIcon from '~icons/nc-icons-v2/users.svg'
-import NcCornerDownLeftIcon from '~icons/nc-icons-v2/corner-down-left.svg'
-import NcMonitorIcon from '~icons/nc-icons-v2/monitor.svg'
-import NcMinusIcon from '~icons/nc-icons-v2/minus.svg'
-import NcNavigation2Icon from '~icons/nc-icons-v2/navigation-2.svg'
-import NcChevronLeftIcon from '~icons/nc-icons-v2/chevron-left.svg'
-import NcFilmIcon from '~icons/nc-icons-v2/film.svg'
-import NcMoonIcon from '~icons/nc-icons-v2/moon.svg'
-import NcShieldOffIcon from '~icons/nc-icons-v2/shield-off.svg'
-import NcMousePointerIcon from '~icons/nc-icons-v2/mouse-pointer.svg'
-import NcAlignLeftIcon from '~icons/nc-icons-v2/align-left.svg'
-import NcInsertColumnLeftIcon from '~icons/nc-icons-v2/insert-column-left.svg'
-import NcInsertColumnRightIcon from '~icons/nc-icons-v2/insert-column-right.svg'
-import NcInsertRowAboveIcon from '~icons/nc-icons-v2/insert-row-above.svg'
-import NcInsertRowBelowIcon from '~icons/nc-icons-v2/insert-row-below.svg'
-import NcMoveRowUpIcon from '~icons/nc-icons-v2/move-row-up.svg'
-import NcMoveRowDownIcon from '~icons/nc-icons-v2/move-row-down.svg'
-import NcMoveColumnLeftIcon from '~icons/nc-icons-v2/move-column-left.svg'
-import NcMoveColumnRightIcon from '~icons/nc-icons-v2/move-column-right.svg'
-import NcHeartIcon from '~icons/nc-icons-v2/heart.svg'
-import NcTrendingUpIcon from '~icons/nc-icons-v2/trending-up.svg'
-import NcYoutube2Icon from '~icons/nc-icons/youtube2.svg'
-import NcRedditIcon from '~icons/nc-icons/reddit.svg'
-import NcTwitterIcon from '~icons/nc-icons/twitter-x-line.svg'
-import NcDiscordIcon from '~icons/nc-icons/discord.svg'
-import NcVerticalAlignTop from '~icons/nc-icons/align-vertical-top.svg'
-import NcVerticalAlignCenter from '~icons/nc-icons/align-vertical-center.svg'
-import NcVerticalAlignBottom from '~icons/nc-icons/align-vertical-bottom.svg'
-import NcAngleRotateCw from '~icons/nc-icons/angle-rotate-cw.svg'
-import NcCheckCircle2 from '~icons/nc-icons/check-2.svg'
-import NcMessageCircleFilled from '~icons/nc-icons-v2/message-circle-filled.svg'
-import NcChartScatterPlot from '~icons/nc-icons-v2/scatter-plot.svg'
-import NcChartDonut from '~icons/nc-icons-v2/chart-donut.svg'
-import NcChartBar from '~icons/nc-icons-v2/chart-bar.svg'
-import NcChartLine from '~icons/nc-icons-v2/chart-line.svg'
-import NcChartPie from '~icons/nc-icons-v2/chart-pie.svg'
-import NcGaugeWidget from '~icons/nc-icons-v2/gauge-widget.svg'
+const NcColumnsIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/columns.svg'))
+const NcTabsIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/tabs.svg'))
+const NcSquareChevronDownIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/square-chevron-down.svg'))
+const NcUnderlineIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/underline.svg'))
+const NcGridIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/grid.svg'))
+const NcTriangleIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/triangle.svg'))
+const NcSearchIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/search.svg'))
+const NcVolume2Icon = defineAsyncComponent(() => import('~icons/nc-icons-v2/volume-2.svg'))
+const NcArrowUpCircleIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/arrow-up-circle.svg'))
+const NcArrowUpCircleSolidIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/arrow-up-circle-solid.svg'))
+const NcPauseCircleIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/pause-circle.svg'))
+const NcCheckSquareIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/check-square.svg'))
+const NcArrowDownIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/arrow-down.svg'))
+const NcCornerRightUpIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/corner-right-up.svg'))
+const NcChevronsRightIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/chevrons-right.svg'))
+const NcListIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/list.svg'))
+const NcListEndIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/list-end.svg'))
+const NcWandSparklesIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/wand-sparkles.svg'))
+const NcUpgradeSparkleIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/upgrade-sparkle.svg'))
+const NcNumberListIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/number-list.svg'))
+const NcCheckListIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/check-list.svg'))
+const NcChevronsDownIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/chevrons-down.svg'))
+const NcCornerUpRightIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/corner-up-right.svg'))
+const NcTargetIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/target.svg'))
+const NcScissorsIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/scissors.svg'))
+const NcMinimize2Icon = defineAsyncComponent(() => import('~icons/nc-icons-v2/minimize-2.svg'))
+const NcPlayCircleIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/play-circle.svg'))
+const NcCrosshairIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/crosshair.svg'))
+const NcAirplayIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/airplay.svg'))
+const NcXOctagonIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/x-octagon.svg'))
+const NcRepeatIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/repeat.svg'))
+const NcEdit3Icon = defineAsyncComponent(() => import('~icons/nc-icons-v2/edit-3.svg'))
+const NcVolume1Icon = defineAsyncComponent(() => import('~icons/nc-icons-v2/volume-1.svg'))
+const NcToggleRightIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/toggle-right.svg'))
+const NcUserIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/user.svg'))
+const NcFileMinusIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/file-minus.svg'))
+const NcXCircleIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/x-circle.svg'))
+const NcCircleIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/circle.svg'))
+const NcPhoneMissedIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/phone-missed.svg'))
+const NcEdit2Icon = defineAsyncComponent(() => import('~icons/nc-icons-v2/edit-2.svg'))
+const NcCornerLeftUpIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/corner-left-up.svg'))
+const NcHomeIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/home.svg'))
+const NcHomeFilledIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/home-filled.svg'))
+const NcTableOutlineIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/table-outline.svg'))
+const NcTableFilledIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/table-filled.svg'))
+const NcTableIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/nc-table.svg'))
+const NcAutomationsFilledIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/automations-filled.svg'))
+const NcGitlabIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/gitlab.svg'))
+const NcSmartphoneIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/smartphone.svg'))
+const NcMoreHorizontalIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/more-horizontal.svg'))
+const NcSlidersIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/sliders.svg'))
+const NcArrowUpLeftIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/arrow-up-left.svg'))
+const NcChevronDownIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/chevron-down.svg'))
+const NcHexagonIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/hexagon.svg'))
+const NcGithubIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/github.svg'))
+const NcCropIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/crop.svg'))
+const NcBriefcaseIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/briefcase.svg'))
+const NcRotateCwIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/rotate-cw.svg'))
+const NcInboxIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/inbox.svg'))
+const NcAlignJustifyIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/align-justify.svg'))
+const NcPlusSquareIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/plus-square.svg'))
+const NcPowerIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/power.svg'))
+const NcDatabaseIcon2 = defineAsyncComponent(() => import('~icons/nc-icons-v2/database.svg'))
+const NcCameraOffIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/camera-off.svg'))
+const NcToggleLeftIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/toggle-left.svg'))
+const NcFileIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/file.svg'))
+const NcMessageCircleIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/message-circle.svg'))
+const NcTerminalIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/terminal.svg'))
+const NcMoveIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/move.svg'))
+const NcMoveHorizontalIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/move-horizontal.svg'))
+const NcMaximizeIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/maximize.svg'))
+const NcChevronUpIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/chevron-up.svg'))
+const NcArrowDownLeftIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/arrow-down-left.svg'))
+const NcFileTextIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/file-text.svg'))
+const NcFileTextSolidIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/file-text-solid.svg'))
+const NcDropletIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/droplet.svg'))
+const NcZapOffIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/zap-off.svg'))
+const NcXIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/x.svg'))
+const NcBarChartIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/bar-chart.svg'))
+const NcLockIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/lock.svg'))
+const NcLogInIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/log-in.svg'))
+const NcRefreshCwIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/refresh-cw.svg'))
+const NcChevronRightIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/chevron-right.svg'))
+const NcClipboardIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/clipboard.svg'))
+const NcPackageIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/package.svg'))
+const NcInstagramIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/instagram.svg'))
+const NcLinkIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/link.svg'))
+const NcVideoOffIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/video-off.svg'))
+const NcKeyIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/key.svg'))
+const NcCornerDownRightIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/corner-down-right.svg'))
+const NcArrowRightIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/arrow-right.svg'))
+const NcStopCircleIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/stop-circle.svg'))
+const NcLogOutIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/log-out.svg'))
+const NcArrowLeftCircleIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/arrow-left-circle.svg'))
+const NcBarChart2Icon = defineAsyncComponent(() => import('~icons/nc-icons-v2/bar-chart-2.svg'))
+const NcDonutChartIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/donut-chart.svg'))
+const NcScatterChartIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/scatter-chart.svg'))
+const NcTreemapChartIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/treemap-chart.svg'))
+const NcGitPullRequestIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/git-pull-request.svg'))
+const NcMinimizeIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/minimize.svg'))
+const NcMinusSquareIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/minus-square.svg'))
+const NcSettingsIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/settings.svg'))
+const NcCloudSnowIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/cloud-snow.svg'))
+const NcThumbsDownIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/thumbs-down.svg'))
+const NcTypeIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/type.svg'))
+const NcPhoneOutgoingIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/phone-outgoing.svg'))
+const NcPocketIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/pocket.svg'))
+const NcMailIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/mail.svg'))
+const NcShieldIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/shield.svg'))
+const NcDownloadIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/download.svg'))
+const NcPhoneForwardedIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/phone-forwarded.svg'))
+const NcCornerRightDownIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/corner-right-down.svg'))
+const NcBookOpenIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/book-open.svg'))
+const NcServerIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/server.svg'))
+const NcTvIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/tv.svg'))
+const NcSkipForwardIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/skip-forward.svg'))
+const NcVolumeIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/volume.svg'))
+const NcUserPlusIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/user-plus.svg'))
+const NcBatteryChargingIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/battery-charging.svg'))
+const NcLayersIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/layers.svg'))
+const NcSlashIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/slash.svg'))
+const NcRadioIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/radio.svg'))
+const NcBookIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/book.svg'))
+const NcUserMinusIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/user-minus.svg'))
+const NcBellIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/bell.svg'))
+const NcGitBranchIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/git-branch.svg'))
+const NcSandboxIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/sandbox.svg'))
+const NcSandboxPlusIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/sandbox-plus.svg'))
+const NcCodeIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/code.svg'))
+const NcCodeBlockIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/code-block.svg'))
+const NcCastIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/cast.svg'))
+const NcFlagIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/flag.svg'))
+const NcEyeOffIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/eye-off.svg'))
+const NcBatteryIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/battery.svg'))
+const NcDiscIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/disc.svg'))
+const NcFrownIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/frown.svg'))
+const NcToolIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/tool.svg'))
+const NcBoldIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/bold.svg'))
+const NcHashIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/hash.svg'))
+const NcShare2Icon = defineAsyncComponent(() => import('~icons/nc-icons-v2/share-2.svg'))
+const NcPlusIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/plus.svg'))
+const NcCheckIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/check.svg'))
+const NcRotateCcwIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/rotate-ccw.svg'))
+const NcUndoIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/undo.svg'))
+const NcRedoIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/redo.svg'))
+const NcHardDriveIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/hard-drive.svg'))
+const NcBluetoothIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/bluetooth.svg'))
+const NcPieChartIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/pie-chart.svg'))
+const NcRssIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/rss.svg'))
+const NcWifiIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/wifi.svg'))
+const NcCornerUpLeftIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/corner-up-left.svg'))
+const NcInfoIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/info.svg'))
+const NcUserXIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/user-x.svg'))
+const NcLoaderIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/loader.svg'))
+const NcRefreshCcwIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/refresh-ccw.svg'))
+const NcFolderPlusIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/folder-plus.svg'))
+const NcMicIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/mic.svg'))
+const NcCopyIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/copy.svg'))
+const NcZoomInIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/zoom-in.svg'))
+const NcArrowRightCircleIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/arrow-right-circle.svg'))
+const NcAlignRightIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/align-right.svg'))
+const NcImageIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/image.svg'))
+const NcMaximize2Icon = defineAsyncComponent(() => import('~icons/nc-icons-v2/maximize-2.svg'))
+const NcFullscreenIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/fullscreen.svg'))
+const NcCheckCircleIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/check-circle.svg'))
+const NcSaveIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/save.svg'))
+const NcSmileIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/smile.svg'))
+const NcNavigationIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/navigation.svg'))
+const NcPaperclipIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/paperclip.svg'))
+const NcLucideBold = defineAsyncComponent(() => import('~icons/nc-icons-v2/lucide-bold.svg'))
+const NcLucideItalic = defineAsyncComponent(() => import('~icons/nc-icons-v2/lucide-italic.svg'))
+const NcLucideUnderline = defineAsyncComponent(() => import('~icons/nc-icons-v2/lucide-underline.svg'))
+const NcLucideStrikethrough = defineAsyncComponent(() => import('~icons/nc-icons-v2/lucide-strikethrough.svg'))
+const NcLucideLink = defineAsyncComponent(() => import('~icons/nc-icons-v2/lucide-link.svg'))
+const NcLucideAtSign = defineAsyncComponent(() => import('~icons/nc-icons-v2/lucide-at-sign.svg'))
+const NcLucidePaperclip = defineAsyncComponent(() => import('~icons/nc-icons-v2/lucide-paperclip.svg'))
+const NcFastForwardIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/fast-forward.svg'))
+const NcXSquareIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/x-square.svg'))
+const NcAwardIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/award.svg'))
+const NcZoomOutIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/zoom-out.svg'))
+const NcBoxIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/box.svg'))
+const NcThumbsUpIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/thumbs-up.svg'))
+const NcPercentIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/percent.svg'))
+const NcSidebarIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/sidebar.svg'))
+const NcSquareIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/square.svg'))
+const NcPlayIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/play.svg'))
+const NcGitCommitIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/git-commit.svg'))
+const NcSendIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/send.svg'))
+const NcPhoneCallIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/phone-call.svg'))
+const NcCameraIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/camera.svg'))
+const NcLink2Icon = defineAsyncComponent(() => import('~icons/nc-icons-v2/link-2.svg'))
+const NcPrinterIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/printer.svg'))
+const NcFolderMinusIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/folder-minus.svg'))
+const NcArrowUpRightIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/arrow-up-right.svg'))
+const NcPenToolIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/pen-tool.svg'))
+const NcAtSignIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/at-sign.svg'))
+const NcTrashIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/trash.svg'))
+const NcHistoryIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/history.svg'))
+const NcWifiOffIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/wifi-off.svg'))
+const NcCornerLeftDownIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/corner-left-down.svg'))
+const NcDollarSignIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/dollar-sign.svg'))
+const NcStarIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/star.svg'))
+const NcCloudOffIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/cloud-off.svg'))
+const NcMessageSquareIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/message-square.svg'))
+const NcMessageSquare1OutlineIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/message-square1-outline.svg'))
+const NcMessageSquare1SolidIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/message-square1-solid.svg'))
+const NcEditIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/edit.svg'))
+const NcAlertCircleIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/alert-circle.svg'))
+const NcAlertCircleFilledIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/alert-circle-filled.svg'))
+const NcChevronsUpIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/chevrons-up.svg'))
+const NcUploadCloudIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/upload-cloud.svg'))
+const NcYoutubeIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/youtube.svg'))
+const NcUnlockIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/unlock.svg'))
+const NcCompassIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/compass.svg'))
+const NcPlusCircleIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/plus-circle.svg'))
+const NcCreditCardIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/credit-card.svg'))
+const NcTrash2Icon = defineAsyncComponent(() => import('~icons/nc-icons-v2/trash-2.svg'))
+const NcSkipBackIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/skip-back.svg'))
+const NcFilePlusIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/file-plus.svg'))
+const NcDeleteIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/delete.svg'))
+const NcCommandIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/command.svg'))
+const NcClockIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/clock.svg'))
+const NcOctagonIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/octagon.svg'))
+const NcPhoneIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/phone.svg'))
+const NcEyeIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/eye.svg'))
+const NcPhoneOffIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/phone-off.svg'))
+const NcExternalLinkIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/external-link.svg'))
+const NcZapIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/zap.svg'))
+const NcAgentIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/agent.svg'))
+const NcMoreVerticalIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/more-vertical.svg'))
+const NcMicOffIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/mic-off.svg'))
+const NcShareIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/share.svg'))
+const NcArrowUpIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/arrow-up.svg'))
+const NcArrowUpDownIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/arrow-up-down.svg'))
+const NcBellOffIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/bell-off.svg'))
+const NcLinkedinIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/linkedin.svg'))
+const NcVideoIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/video.svg'))
+const NcActivityIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/activity.svg'))
+const NcMapPinIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/map-pin.svg'))
+const NcPinIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/pin.svg'))
+const NcPinOffIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/pin-off.svg'))
+const NcFilterIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/filter.svg'))
+const NcPhoneIncomingIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/phone-incoming.svg'))
+const NcItalicIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/italic.svg'))
+const NcChevronsLeftIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/chevrons-left.svg'))
+const NcCalendarIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/calendar.svg'))
+const NcGlobeIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/globe.svg'))
+const NcArrowLeftIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/arrow-left.svg'))
+const NcAlignCenterIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/align-center.svg'))
+const NcMinusCircleIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/minus-circle.svg'))
+const NcArrowDownRightIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/arrow-down-right.svg'))
+const NcVolumeXIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/volume-x.svg'))
+const NcCloudIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/cloud.svg'))
+const NcDownloadCloudIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/download-cloud.svg'))
+const NcShuffleIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/shuffle.svg'))
+const NcRewindIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/rewind.svg'))
+const NcUploadIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/upload.svg'))
+const NcTrendingDownIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/trending-down.svg'))
+const NcPauseIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/pause.svg'))
+const NcArrowDownCircleIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/arrow-down-circle.svg'))
+const NcBookmarkIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/bookmark.svg'))
+const NcBookmarkSolidIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/bookmark-solid.svg'))
+const NcAlertTriangleIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/alert-triangle.svg'))
+const NcUserCheckIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/user-check.svg'))
+const NcTabletIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/tablet.svg'))
+const NcAlertOctagonIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/alert-octagon.svg'))
+const NcMenuIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/menu.svg'))
+const NcChromeIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/chrome.svg'))
+const NcFolderIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/folder.svg'))
+const NcFolderClosedIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/folder-closed.svg'))
+const NcFolderOpenIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/folder-open.svg'))
+const NcPaletteIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/palette.svg'))
+const NcUsersIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/users.svg'))
+const NcCornerDownLeftIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/corner-down-left.svg'))
+const NcMonitorIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/monitor.svg'))
+const NcMinusIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/minus.svg'))
+const NcNavigation2Icon = defineAsyncComponent(() => import('~icons/nc-icons-v2/navigation-2.svg'))
+const NcChevronLeftIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/chevron-left.svg'))
+const NcFilmIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/film.svg'))
+const NcMoonIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/moon.svg'))
+const NcShieldOffIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/shield-off.svg'))
+const NcMousePointerIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/mouse-pointer.svg'))
+const NcAlignLeftIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/align-left.svg'))
+const NcInsertColumnLeftIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/insert-column-left.svg'))
+const NcInsertColumnRightIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/insert-column-right.svg'))
+const NcInsertRowAboveIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/insert-row-above.svg'))
+const NcInsertRowBelowIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/insert-row-below.svg'))
+const NcMoveRowUpIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/move-row-up.svg'))
+const NcMoveRowDownIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/move-row-down.svg'))
+const NcMoveColumnLeftIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/move-column-left.svg'))
+const NcMoveColumnRightIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/move-column-right.svg'))
+const NcHeartIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/heart.svg'))
+const NcTrendingUpIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/trending-up.svg'))
+const NcYoutube2Icon = defineAsyncComponent(() => import('~icons/nc-icons/youtube2.svg'))
+const NcRedditIcon = defineAsyncComponent(() => import('~icons/nc-icons/reddit.svg'))
+const NcTwitterIcon = defineAsyncComponent(() => import('~icons/nc-icons/twitter-x-line.svg'))
+const NcDiscordIcon = defineAsyncComponent(() => import('~icons/nc-icons/discord.svg'))
+const NcVerticalAlignTop = defineAsyncComponent(() => import('~icons/nc-icons/align-vertical-top.svg'))
+const NcVerticalAlignCenter = defineAsyncComponent(() => import('~icons/nc-icons/align-vertical-center.svg'))
+const NcVerticalAlignBottom = defineAsyncComponent(() => import('~icons/nc-icons/align-vertical-bottom.svg'))
+const NcAngleRotateCw = defineAsyncComponent(() => import('~icons/nc-icons/angle-rotate-cw.svg'))
+const NcCheckCircle2 = defineAsyncComponent(() => import('~icons/nc-icons/check-2.svg'))
+const NcMessageCircleFilled = defineAsyncComponent(() => import('~icons/nc-icons-v2/message-circle-filled.svg'))
+const NcChartScatterPlot = defineAsyncComponent(() => import('~icons/nc-icons-v2/scatter-plot.svg'))
+const NcChartDonut = defineAsyncComponent(() => import('~icons/nc-icons-v2/chart-donut.svg'))
+const NcChartBar = defineAsyncComponent(() => import('~icons/nc-icons-v2/chart-bar.svg'))
+const NcChartLine = defineAsyncComponent(() => import('~icons/nc-icons-v2/chart-line.svg'))
+const NcChartPie = defineAsyncComponent(() => import('~icons/nc-icons-v2/chart-pie.svg'))
+const NcGaugeWidget = defineAsyncComponent(() => import('~icons/nc-icons-v2/gauge-widget.svg'))
 
-import NcSlash1 from '~icons/nc-icons/slash1'
+const NcSlash1 = defineAsyncComponent(() => import('~icons/nc-icons/slash1'))
 
-import NcChevronUpSmall from '~icons/nc-icons/chevron-up-small'
-import NcChevronDownSmall from '~icons/nc-icons/chevron-down-small'
-import NcChevronUpDownSmall from '~icons/nc-icons/chevron-up-down-small'
+const NcChevronUpSmall = defineAsyncComponent(() => import('~icons/nc-icons/chevron-up-small'))
+const NcChevronDownSmall = defineAsyncComponent(() => import('~icons/nc-icons/chevron-down-small'))
+const NcChevronUpDownSmall = defineAsyncComponent(() => import('~icons/nc-icons/chevron-up-down-small'))
 
 // Api snippets lang
-import NcLangShell from '~icons/nc-icons/lang-shell.svg'
-import NcLangJavascript from '~icons/nc-icons/lang-js.svg'
-import NcLangNode from '~icons/nc-icons/lang-node.svg'
-import NcLangNocodbSdk from '~icons/nc-icons/lang-nc-sdk.svg'
-import NcLangPhp from '~icons/nc-icons/lang-php.svg'
-import NcLangPython from '~icons/nc-icons/lang-python.svg'
-import NcLangRuby from '~icons/nc-icons/lang-ruby.svg'
-import NcLangJava from '~icons/nc-icons/lang-java.svg'
-import NcLangC from '~icons/nc-icons/lang-c.svg'
+const NcLangShell = defineAsyncComponent(() => import('~icons/nc-icons/lang-shell.svg'))
+const NcLangJavascript = defineAsyncComponent(() => import('~icons/nc-icons/lang-js.svg'))
+const NcLangNode = defineAsyncComponent(() => import('~icons/nc-icons/lang-node.svg'))
+const NcLangNocodbSdk = defineAsyncComponent(() => import('~icons/nc-icons/lang-nc-sdk.svg'))
+const NcLangPhp = defineAsyncComponent(() => import('~icons/nc-icons/lang-php.svg'))
+const NcLangPython = defineAsyncComponent(() => import('~icons/nc-icons/lang-python.svg'))
+const NcLangRuby = defineAsyncComponent(() => import('~icons/nc-icons/lang-ruby.svg'))
+const NcLangJava = defineAsyncComponent(() => import('~icons/nc-icons/lang-java.svg'))
+const NcLangC = defineAsyncComponent(() => import('~icons/nc-icons/lang-c.svg'))
 
-import NcGridViewIcon from '~icons/nc-icons/grid'
-import NcFormViewIcon from '~icons/nc-icons/form'
-import NcGalleryViewIcon from '~icons/nc-icons/gallery'
-import NcKanbanViewIcon from '~icons/nc-icons/kanban'
-import NcCalendarViewIcon from '~icons/nc-icons/calendar'
-import NcTimelineViewIcon from '~icons/nc-icons/timeline'
-import NcGanttViewIcon from '~icons/nc-icons/view-gantt'
-import NcMapViewIcon from '~icons/nc-icons/map'
-import NcPuzzleSolid from '~icons/nc-icons/puzzle-solid'
-import NcPuzzleOutline from '~icons/nc-icons/puzzle-outline'
+const NcGridViewIcon = defineAsyncComponent(() => import('~icons/nc-icons/grid'))
+const NcFormViewIcon = defineAsyncComponent(() => import('~icons/nc-icons/form'))
+const NcGalleryViewIcon = defineAsyncComponent(() => import('~icons/nc-icons/gallery'))
+const NcKanbanViewIcon = defineAsyncComponent(() => import('~icons/nc-icons/kanban'))
+const NcCalendarViewIcon = defineAsyncComponent(() => import('~icons/nc-icons/calendar'))
+const NcTimelineViewIcon = defineAsyncComponent(() => import('~icons/nc-icons/timeline'))
+const NcGanttViewIcon = defineAsyncComponent(() => import('~icons/nc-icons/view-gantt'))
+const NcMapViewIcon = defineAsyncComponent(() => import('~icons/nc-icons/map'))
+const NcPuzzleSolid = defineAsyncComponent(() => import('~icons/nc-icons/puzzle-solid'))
+const NcPuzzleOutline = defineAsyncComponent(() => import('~icons/nc-icons/puzzle-outline'))
 
-import NcInfoSolid from '~icons/nc-icons/info-solid'
-import NcPlaceholderIcon from '~icons/nc-icons/placeholder-icon'
-import NcImagePlaceholderIcon from '~icons/nc-icons/image-placeholder.svg'
-import NcSpanner from '~icons/nc-icons/spanner'
-import NcScript from '~icons/nc-icons/script'
-import NcAutoAwesome from '~icons/nc-icons/auto_awesome'
-import NcPlusAi from '~icons/nc-icons/plus-ai'
-import NcPlusMultiple from '~icons/nc-icons/plus-multiple'
-import NcPlusSquareSolid from '~icons/nc-icons/plus-square-solid'
-import NcDashboards from '~icons/nc-icons/dashboards'
+const NcInfoSolid = defineAsyncComponent(() => import('~icons/nc-icons/info-solid'))
+const NcPlaceholderIcon = defineAsyncComponent(() => import('~icons/nc-icons/placeholder-icon'))
+const NcImagePlaceholderIcon = defineAsyncComponent(() => import('~icons/nc-icons/image-placeholder.svg'))
+const NcSpanner = defineAsyncComponent(() => import('~icons/nc-icons/spanner'))
+const NcScript = defineAsyncComponent(() => import('~icons/nc-icons/script'))
+const NcAutoAwesome = defineAsyncComponent(() => import('~icons/nc-icons/auto_awesome'))
+const NcPlusAi = defineAsyncComponent(() => import('~icons/nc-icons/plus-ai'))
+const NcPlusMultiple = defineAsyncComponent(() => import('~icons/nc-icons/plus-multiple'))
+const NcPlusSquareSolid = defineAsyncComponent(() => import('~icons/nc-icons/plus-square-solid'))
+const NcDashboards = defineAsyncComponent(() => import('~icons/nc-icons/dashboards'))
 
 /* file types */
 
-import NcFileTypeCsv from '~icons/nc-icons-v2/file-type-csv'
-import NcFileTypeCsvSmall from '~icons/nc-icons-v2/file-type-csv-small'
-import NcFileTypeExcel from '~icons/nc-icons-v2/file-type-excel'
-import NcFileTypePdf from '~icons/nc-icons-v2/file-type-pdf'
-import NcFileTypeWord from '~icons/nc-icons-v2/file-type-word'
-import NcFileTypePresentation from '~icons/nc-icons-v2/file-type-presentation'
-import NcFileTypeVideo from '~icons/nc-icons-v2/file-type-video'
-import NcFileTypeAudio from '~icons/nc-icons-v2/file-type-audio'
-import NcFileTypeImage from '~icons/nc-icons-v2/file-type-image'
-import NcFileTypeZip from '~icons/nc-icons-v2/file-type-zip'
-import NcFileTypeUnknown from '~icons/nc-icons-v2/file-type-unknown'
-import NcFileSearch from '~icons/nc-icons-v2/file-search'
-import NcFileTypeJson from '~icons/nc-icons-v2/file-type-json'
+const NcFileTypeCsv = defineAsyncComponent(() => import('~icons/nc-icons-v2/file-type-csv'))
+const NcFileTypeCsvSmall = defineAsyncComponent(() => import('~icons/nc-icons-v2/file-type-csv-small'))
+const NcFileTypeExcel = defineAsyncComponent(() => import('~icons/nc-icons-v2/file-type-excel'))
+const NcFileTypePdf = defineAsyncComponent(() => import('~icons/nc-icons-v2/file-type-pdf'))
+const NcFileTypeWord = defineAsyncComponent(() => import('~icons/nc-icons-v2/file-type-word'))
+const NcFileTypePresentation = defineAsyncComponent(() => import('~icons/nc-icons-v2/file-type-presentation'))
+const NcFileTypeVideo = defineAsyncComponent(() => import('~icons/nc-icons-v2/file-type-video'))
+const NcFileTypeAudio = defineAsyncComponent(() => import('~icons/nc-icons-v2/file-type-audio'))
+const NcFileTypeImage = defineAsyncComponent(() => import('~icons/nc-icons-v2/file-type-image'))
+const NcFileTypeZip = defineAsyncComponent(() => import('~icons/nc-icons-v2/file-type-zip'))
+const NcFileTypeUnknown = defineAsyncComponent(() => import('~icons/nc-icons-v2/file-type-unknown'))
+const NcFileSearch = defineAsyncComponent(() => import('~icons/nc-icons-v2/file-search'))
+const NcFileTypeJson = defineAsyncComponent(() => import('~icons/nc-icons-v2/file-type-json'))
 
 /* imports */
 
-import NcImportAirtable from '~icons/nc-icons-v2/import-airtable'
-import NcImportCsv from '~icons/nc-icons-v2/import-csv'
-import NcImportJson from '~icons/nc-icons-v2/import-json'
-import NcImportExcel from '~icons/nc-icons-v2/import-excel'
-import NcImportSheets from '~icons/nc-icons-v2/import-sheets'
-import NcImportSalesforce from '~icons/nc-icons-v2/import-salesforce'
-import NcImportMonday from '~icons/nc-icons-v2/import-monday'
+const NcImportAirtable = defineAsyncComponent(() => import('~icons/nc-icons-v2/import-airtable'))
+const NcImportCsv = defineAsyncComponent(() => import('~icons/nc-icons-v2/import-csv'))
+const NcImportJson = defineAsyncComponent(() => import('~icons/nc-icons-v2/import-json'))
+const NcImportExcel = defineAsyncComponent(() => import('~icons/nc-icons-v2/import-excel'))
+const NcImportSheets = defineAsyncComponent(() => import('~icons/nc-icons-v2/import-sheets'))
+const NcImportSalesforce = defineAsyncComponent(() => import('~icons/nc-icons-v2/import-salesforce'))
+const NcImportMonday = defineAsyncComponent(() => import('~icons/nc-icons-v2/import-monday'))
 
-import NcHeading1 from '~icons/nc-icons-v2/heading-1'
-import NcHeading2 from '~icons/nc-icons-v2/heading-2'
-import NcHeading3 from '~icons/nc-icons-v2/heading-3'
-import NcQuote from '~icons/nc-icons-v2/quote'
+const NcHeading1 = defineAsyncComponent(() => import('~icons/nc-icons-v2/heading-1'))
+const NcHeading2 = defineAsyncComponent(() => import('~icons/nc-icons-v2/heading-2'))
+const NcHeading3 = defineAsyncComponent(() => import('~icons/nc-icons-v2/heading-3'))
+const NcQuote = defineAsyncComponent(() => import('~icons/nc-icons-v2/quote'))
 
-import NcPenLine from '~icons/nc-icons-v2/pen-line.svg'
-import NcNode from '~icons/nc-icons-v2/nc-node.svg'
-import NcErd from '~icons/nc-icons/erd'
-import NcInsertBefore from '~icons/nc-icons/insert-before'
-import NcInsertAfter from '~icons/nc-icons/insert-after'
-import NcWebhook from '~icons/nc-icons-v2/webhook'
+const NcPenLine = defineAsyncComponent(() => import('~icons/nc-icons-v2/pen-line.svg'))
+const NcNode = defineAsyncComponent(() => import('~icons/nc-icons-v2/nc-node.svg'))
+const NcErd = defineAsyncComponent(() => import('~icons/nc-icons/erd'))
+const NcInsertBefore = defineAsyncComponent(() => import('~icons/nc-icons/insert-before'))
+const NcInsertAfter = defineAsyncComponent(() => import('~icons/nc-icons/insert-after'))
+const NcWebhook = defineAsyncComponent(() => import('~icons/nc-icons-v2/webhook'))
 
-import NcFormResponse from '~icons/nc-icons-v2/new-form-responce'
-import NcRecordCreate from '~icons/nc-icons-v2/record-create'
-import NcRecordUpdate from '~icons/nc-icons-v2/record-update'
-import NcRecordDelete from '~icons/nc-icons-v2/record-delete'
-import NcRecordEntersView from '~icons/nc-icons-v2/record-enters-view'
-import NcIfElse from '~icons/nc-icons-v2/if-else'
+const NcFormResponse = defineAsyncComponent(() => import('~icons/nc-icons-v2/new-form-responce'))
+const NcRecordCreate = defineAsyncComponent(() => import('~icons/nc-icons-v2/record-create'))
+const NcRecordUpdate = defineAsyncComponent(() => import('~icons/nc-icons-v2/record-update'))
+const NcRecordDelete = defineAsyncComponent(() => import('~icons/nc-icons-v2/record-delete'))
+const NcRecordEntersView = defineAsyncComponent(() => import('~icons/nc-icons-v2/record-enters-view'))
+const NcIfElse = defineAsyncComponent(() => import('~icons/nc-icons-v2/if-else'))
 
-import NcLogoAsanaColored from '~icons/nc-icons-v2/asana-colored.svg'
-import NcLogoAsana from '~icons/nc-icons-v2/asana.svg'
-import NcLogoBitbucketColored from '~icons/nc-icons-v2/bitbucket-colored.svg'
-import NcLogoBitbucket from '~icons/nc-icons-v2/bitbucket.svg'
-import NcLogoBoxLogoColored from '~icons/nc-icons-v2/box-logo-colored.svg'
-import NcLogoBoxLogo from '~icons/nc-icons-v2/box-logo.svg'
-import NcLogoChromeColored from '~icons/nc-icons-v2/chrome-colored.svg'
-import NcLogoClaudeAiColored from '~icons/nc-icons-v2/claude-ai-colored.svg'
-import NcLogoClaudeAi from '~icons/nc-icons-v2/claude-ai.svg'
-import NcLogoDiscordColored from '~icons/nc-icons-v2/discord-colored.svg'
-import NcLogoDiscord from '~icons/nc-icons-v2/discord.svg'
-import NcLogoDropboxColored from '~icons/nc-icons-v2/dropbox-colored.svg'
-import NcLogoDropbox from '~icons/nc-icons-v2/dropbox.svg'
-import NcLogoFacebookColored from '~icons/nc-icons-v2/facebook-colored.svg'
-import NcLogoFacebook from '~icons/nc-icons-v2/facebook.svg'
-import NcLogoFigmaColored from '~icons/nc-icons-v2/figma-colored.svg'
-import NcLogoFigma from '~icons/nc-icons-v2/figma.svg'
-import NcLogoFramerColored from '~icons/nc-icons-v2/framer-colored.svg'
-import NcLogoFramer from '~icons/nc-icons-v2/framer.svg'
-import NcLogoFreshdeskColored from '~icons/nc-icons-v2/freshdesk-colored.svg'
-import NcLogoFreshdesk from '~icons/nc-icons-v2/freshdesk.svg'
-import NcLogoGeminiAiColored from '~icons/nc-icons-v2/gemini-ai-colored.svg'
-import NcLogoGeminiAi from '~icons/nc-icons-v2/gemini-ai.svg'
-import NcLogoGithubColored from '~icons/nc-icons-v2/github-colored.svg'
-import NcLogoGitlabColored from '~icons/nc-icons-v2/gitlab-colored.svg'
-import NcLogoGmailColored from '~icons/nc-icons-v2/gmail-colored.svg'
-import NcLogoGmail from '~icons/nc-icons-v2/gmail.svg'
-import NcLogoGoogleDriveColored from '~icons/nc-icons-v2/google-drive-colored.svg'
-import NcLogoGoogleMapColored from '~icons/nc-icons-v2/google-map-colored.svg'
-import NcLogoOpenStreetMapColored from '~icons/nc-icons-v2/open-street-map.svg'
-import NcLogoGoogleDrive from '~icons/nc-icons-v2/google-drive.svg'
-import NcLogoGreenhouseColored from '~icons/nc-icons-v2/greenhouse-colored.svg'
-import NcLogoGreenhouse from '~icons/nc-icons-v2/greenhouse.svg'
-import NcLogoGroqAiColored from '~icons/nc-icons-v2/groq-ai-colored.svg'
-import NcLogoGroqAi from '~icons/nc-icons-v2/groq-ai.svg'
-import NcLogoHubspotColored from '~icons/nc-icons-v2/hubspot-colored.svg'
-import NcLogoHubspot from '~icons/nc-icons-v2/hubspot.svg'
-import NcLogoInstagramColored from '~icons/nc-icons-v2/instagram-colored.svg'
-import NcLogoIntercomColored from '~icons/nc-icons-v2/intercom-colored.svg'
-import NcLogoIntercom from '~icons/nc-icons-v2/intercom.svg'
-import NcLogoJiraColored from '~icons/nc-icons-v2/jira-colored.svg'
-import NcLogoJira from '~icons/nc-icons-v2/jira.svg'
-import NcLogoLeverColored from '~icons/nc-icons-v2/lever-colored.svg'
-import NcLogoLever from '~icons/nc-icons-v2/lever.svg'
-import NcLogoLinkedinColored from '~icons/nc-icons-v2/linkedin-colored.svg'
-import NcLogoMailchimpColored from '~icons/nc-icons-v2/mailchimp-colored.svg'
-import NcLogoMailchimp from '~icons/nc-icons-v2/mailchimp.svg'
-import NcLogoMiroColored from '~icons/nc-icons-v2/miro-colored.svg'
-import NcLogoMiro from '~icons/nc-icons-v2/miro.svg'
-import NcLogoMondayColored from '~icons/nc-icons-v2/monday-colored.svg'
-import NcLogoMsDynamicsColored from '~icons/nc-icons-v2/ms-dynamics-colored.svg'
-import NcLogoMsDynamics from '~icons/nc-icons-v2/ms-dynamics.svg'
-import NcLogoOllamaColored from '~icons/nc-icons-v2/ollama-colored.svg'
-import NcLogoOllama from '~icons/nc-icons-v2/ollama.svg'
-import NcLogoOpenAiColored from '~icons/nc-icons-v2/open-ai-colored.svg'
-import NcLogoOpenAi from '~icons/nc-icons-v2/open-ai.svg'
-import NcLogoOutlookColored from '~icons/nc-icons-v2/outlook-colored.svg'
-import NcLogoOutlook from '~icons/nc-icons-v2/outlook.svg'
-import NcLogoPipedriveColored from '~icons/nc-icons-v2/pipedrive-colored.svg'
-import NcLogoPipedrive from '~icons/nc-icons-v2/pipedrive.svg'
-import NcLogoQuickbooksColored from '~icons/nc-icons-v2/quickbooks-colored.svg'
-import NcLogoQuickbooks from '~icons/nc-icons-v2/quickbooks.svg'
-import NcLogoSalesforceColored from '~icons/nc-icons-v2/salesforce-colored.svg'
-import NcLogoSalesforce from '~icons/nc-icons-v2/salesforce.svg'
-import NcLogoSlackColored from '~icons/nc-icons-v2/slack-colored.svg'
-import NcLogoSlack from '~icons/nc-icons-v2/slack.svg'
-import NcLogoStripeColored from '~icons/nc-icons-v2/stripe-colored.svg'
-import NcLogoStripe from '~icons/nc-icons-v2/stripe.svg'
-import NcLogoSurveyMonkeyColored from '~icons/nc-icons-v2/survey-monkey-colored.svg'
-import NcLogoSurveyMonkey from '~icons/nc-icons-v2/survey-monkey.svg'
-import NcLogoTeamsColored from '~icons/nc-icons-v2/teams-colored.svg'
-import NcLogoTeams from '~icons/nc-icons-v2/teams.svg'
-import NcLogoTelegramColored from '~icons/nc-icons-v2/telegram-colored.svg'
-import NcLogoTelegram from '~icons/nc-icons-v2/telegram.svg'
-import NcLogoTrelloColored from '~icons/nc-icons-v2/trello-colored.svg'
-import NcLogoTrello from '~icons/nc-icons-v2/trello.svg'
-import NcLogoTwilioColored from '~icons/nc-icons-v2/twilio-colored.svg'
-import NcLogoTwilio from '~icons/nc-icons-v2/twilio.svg'
-import NcLogoTwitchColored from '~icons/nc-icons-v2/twitch-colored.svg'
-import NcLogoTwitch from '~icons/nc-icons-v2/twitch.svg'
-import NcLogoTwitterColored from '~icons/nc-icons-v2/twitter-colored.svg'
-import NcLogoTwitter from '~icons/nc-icons-v2/twitter.svg'
-import NcLogoTypeformColored from '~icons/nc-icons-v2/typeform-colored.svg'
-import NcLogoTypeform from '~icons/nc-icons-v2/typeform.svg'
-import NcLogoWhatsappColored from '~icons/nc-icons-v2/whatsapp-colored.svg'
-import NcLogoWhatsapp from '~icons/nc-icons-v2/whatsapp.svg'
-import NcLogoWorkdayColored from '~icons/nc-icons-v2/workday-colored.svg'
-import NcLogoWorkdayColoredOutline from '~icons/nc-icons-v2/workday-colored-outline.svg'
-import NcLogoWorkday from '~icons/nc-icons-v2/workday.svg'
-import NcLogoZendeskColored from '~icons/nc-icons-v2/zendesk-colored.svg'
-import NcLogoZendesk from '~icons/nc-icons-v2/zendesk.svg'
-import NcLogoZohoColored from '~icons/nc-icons-v2/zoho-colored.svg'
-import NcLogoZoho from '~icons/nc-icons-v2/zoho.svg'
-import NcLogoBaserowColored from '~icons/nc-icons-v2/baserow-colored.svg'
-import NcLogoSoftrColored from '~icons/nc-icons-v2/softr-colored.svg'
-import NcLogoNotionColored from '~icons/nc-icons-v2/notion-colored.svg'
-import NcLogoCodaColored from '~icons/nc-icons-v2/coda-colored.svg'
-import NcLogoRetoolColored from '~icons/nc-icons-v2/retool-colored.svg'
-import NcLogoN8nColored from '~icons/nc-icons-v2/n8n-colored.svg'
-import NcLogoZapierColored from '~icons/nc-icons-v2/zapier-colored.svg'
-import NcLogoMakeColored from '~icons/nc-icons-v2/make-colored.svg'
-import NcLogoCrewAi from '~icons/nc-icons-v2/crew-ai.svg'
-import NcLogoManusIm from '~icons/nc-icons-v2/manus-im.svg'
-import NcLogoHuggingface from '~icons/nc-icons-v2/huggingface-colored.svg'
-import NcLogoReplitAi from '~icons/nc-icons-v2/replit-ai-colored.svg'
-import NcLogoLangchain from '~icons/nc-icons-v2/langchain.svg'
-import NcLogoAlibabaAi from '~icons/nc-icons-v2/alibaba-ai.svg'
-import NcLogoBasetenAi from '~icons/nc-icons-v2/baseten-ai.svg'
-import NcLogoCerebrasAi from '~icons/nc-icons-v2/cerebras-ai.svg'
-import NcLogoCohereAi from '~icons/nc-icons-v2/cohere-ai.svg'
-import NcLogoDeepinfraAi from '~icons/nc-icons-v2/deepinfra-ai.svg'
-import NcLogoFireworksAi from '~icons/nc-icons-v2/fireworks-ai.svg'
-import NcLogoMistralAi from '~icons/nc-icons-v2/mistral-ai.svg'
-import NcLogoTogetherAi from '~icons/nc-icons-v2/together-ai.svg'
-import NcLogoVercelAi from '~icons/nc-icons-v2/vercel-ai.svg'
-import NcLogoXaiAi from '~icons/nc-icons-v2/xai-ai.svg'
-import NcLogoBambooHrColored from '~icons/nc-icons-v2/bamboo-hr-colored.svg'
-import NcLogoDockerColored from '~icons/nc-icons-v2/docker-colored.svg'
-import NcLogoHootsuiteColored from '~icons/nc-icons-v2/hootsuite-colored.svg'
-import NcLogoGongColored from '~icons/nc-icons-v2/gong-colored.svg'
-import NcLogoProductBoardColored from '~icons/nc-icons-v2/product-board-colored.svg'
-import NcLogoXeroColored from '~icons/nc-icons-v2/xero-colored.svg'
-import NcLogoSketchColored from '~icons/nc-icons-v2/sketch-colored.svg'
-import NcLogoLookerColored from '~icons/nc-icons-v2/looker-colored.svg'
-import NcLogoPowerLogoColored from '~icons/nc-icons-v2/power-logo-colored.svg'
-import NcLogoClickupColored from '~icons/nc-icons-v2/clickup-colored.svg'
+const NcLogoAsanaColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/asana-colored.svg'))
+const NcLogoAsana = defineAsyncComponent(() => import('~icons/nc-icons-v2/asana.svg'))
+const NcLogoBitbucketColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/bitbucket-colored.svg'))
+const NcLogoBitbucket = defineAsyncComponent(() => import('~icons/nc-icons-v2/bitbucket.svg'))
+const NcLogoBoxLogoColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/box-logo-colored.svg'))
+const NcLogoBoxLogo = defineAsyncComponent(() => import('~icons/nc-icons-v2/box-logo.svg'))
+const NcLogoChromeColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/chrome-colored.svg'))
+const NcLogoClaudeAiColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/claude-ai-colored.svg'))
+const NcLogoClaudeAi = defineAsyncComponent(() => import('~icons/nc-icons-v2/claude-ai.svg'))
+const NcLogoDiscordColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/discord-colored.svg'))
+const NcLogoDiscord = defineAsyncComponent(() => import('~icons/nc-icons-v2/discord.svg'))
+const NcLogoDropboxColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/dropbox-colored.svg'))
+const NcLogoDropbox = defineAsyncComponent(() => import('~icons/nc-icons-v2/dropbox.svg'))
+const NcLogoFacebookColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/facebook-colored.svg'))
+const NcLogoFacebook = defineAsyncComponent(() => import('~icons/nc-icons-v2/facebook.svg'))
+const NcLogoFigmaColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/figma-colored.svg'))
+const NcLogoFigma = defineAsyncComponent(() => import('~icons/nc-icons-v2/figma.svg'))
+const NcLogoFramerColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/framer-colored.svg'))
+const NcLogoFramer = defineAsyncComponent(() => import('~icons/nc-icons-v2/framer.svg'))
+const NcLogoFreshdeskColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/freshdesk-colored.svg'))
+const NcLogoFreshdesk = defineAsyncComponent(() => import('~icons/nc-icons-v2/freshdesk.svg'))
+const NcLogoGeminiAiColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/gemini-ai-colored.svg'))
+const NcLogoGeminiAi = defineAsyncComponent(() => import('~icons/nc-icons-v2/gemini-ai.svg'))
+const NcLogoGithubColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/github-colored.svg'))
+const NcLogoGitlabColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/gitlab-colored.svg'))
+const NcLogoGmailColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/gmail-colored.svg'))
+const NcLogoGmail = defineAsyncComponent(() => import('~icons/nc-icons-v2/gmail.svg'))
+const NcLogoGoogleDriveColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/google-drive-colored.svg'))
+const NcLogoGoogleMapColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/google-map-colored.svg'))
+const NcLogoOpenStreetMapColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/open-street-map.svg'))
+const NcLogoGoogleDrive = defineAsyncComponent(() => import('~icons/nc-icons-v2/google-drive.svg'))
+const NcLogoGreenhouseColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/greenhouse-colored.svg'))
+const NcLogoGreenhouse = defineAsyncComponent(() => import('~icons/nc-icons-v2/greenhouse.svg'))
+const NcLogoGroqAiColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/groq-ai-colored.svg'))
+const NcLogoGroqAi = defineAsyncComponent(() => import('~icons/nc-icons-v2/groq-ai.svg'))
+const NcLogoHubspotColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/hubspot-colored.svg'))
+const NcLogoHubspot = defineAsyncComponent(() => import('~icons/nc-icons-v2/hubspot.svg'))
+const NcLogoInstagramColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/instagram-colored.svg'))
+const NcLogoIntercomColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/intercom-colored.svg'))
+const NcLogoIntercom = defineAsyncComponent(() => import('~icons/nc-icons-v2/intercom.svg'))
+const NcLogoJiraColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/jira-colored.svg'))
+const NcLogoJira = defineAsyncComponent(() => import('~icons/nc-icons-v2/jira.svg'))
+const NcLogoLeverColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/lever-colored.svg'))
+const NcLogoLever = defineAsyncComponent(() => import('~icons/nc-icons-v2/lever.svg'))
+const NcLogoLinkedinColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/linkedin-colored.svg'))
+const NcLogoMailchimpColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/mailchimp-colored.svg'))
+const NcLogoMailchimp = defineAsyncComponent(() => import('~icons/nc-icons-v2/mailchimp.svg'))
+const NcLogoMiroColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/miro-colored.svg'))
+const NcLogoMiro = defineAsyncComponent(() => import('~icons/nc-icons-v2/miro.svg'))
+const NcLogoMondayColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/monday-colored.svg'))
+const NcLogoMsDynamicsColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/ms-dynamics-colored.svg'))
+const NcLogoMsDynamics = defineAsyncComponent(() => import('~icons/nc-icons-v2/ms-dynamics.svg'))
+const NcLogoOllamaColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/ollama-colored.svg'))
+const NcLogoOllama = defineAsyncComponent(() => import('~icons/nc-icons-v2/ollama.svg'))
+const NcLogoOpenAiColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/open-ai-colored.svg'))
+const NcLogoOpenAi = defineAsyncComponent(() => import('~icons/nc-icons-v2/open-ai.svg'))
+const NcLogoOutlookColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/outlook-colored.svg'))
+const NcLogoOutlook = defineAsyncComponent(() => import('~icons/nc-icons-v2/outlook.svg'))
+const NcLogoPipedriveColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/pipedrive-colored.svg'))
+const NcLogoPipedrive = defineAsyncComponent(() => import('~icons/nc-icons-v2/pipedrive.svg'))
+const NcLogoQuickbooksColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/quickbooks-colored.svg'))
+const NcLogoQuickbooks = defineAsyncComponent(() => import('~icons/nc-icons-v2/quickbooks.svg'))
+const NcLogoSalesforceColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/salesforce-colored.svg'))
+const NcLogoSalesforce = defineAsyncComponent(() => import('~icons/nc-icons-v2/salesforce.svg'))
+const NcLogoSlackColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/slack-colored.svg'))
+const NcLogoSlack = defineAsyncComponent(() => import('~icons/nc-icons-v2/slack.svg'))
+const NcLogoStripeColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/stripe-colored.svg'))
+const NcLogoStripe = defineAsyncComponent(() => import('~icons/nc-icons-v2/stripe.svg'))
+const NcLogoSurveyMonkeyColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/survey-monkey-colored.svg'))
+const NcLogoSurveyMonkey = defineAsyncComponent(() => import('~icons/nc-icons-v2/survey-monkey.svg'))
+const NcLogoTeamsColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/teams-colored.svg'))
+const NcLogoTeams = defineAsyncComponent(() => import('~icons/nc-icons-v2/teams.svg'))
+const NcLogoTelegramColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/telegram-colored.svg'))
+const NcLogoTelegram = defineAsyncComponent(() => import('~icons/nc-icons-v2/telegram.svg'))
+const NcLogoTrelloColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/trello-colored.svg'))
+const NcLogoTrello = defineAsyncComponent(() => import('~icons/nc-icons-v2/trello.svg'))
+const NcLogoTwilioColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/twilio-colored.svg'))
+const NcLogoTwilio = defineAsyncComponent(() => import('~icons/nc-icons-v2/twilio.svg'))
+const NcLogoTwitchColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/twitch-colored.svg'))
+const NcLogoTwitch = defineAsyncComponent(() => import('~icons/nc-icons-v2/twitch.svg'))
+const NcLogoTwitterColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/twitter-colored.svg'))
+const NcLogoTwitter = defineAsyncComponent(() => import('~icons/nc-icons-v2/twitter.svg'))
+const NcLogoTypeformColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/typeform-colored.svg'))
+const NcLogoTypeform = defineAsyncComponent(() => import('~icons/nc-icons-v2/typeform.svg'))
+const NcLogoWhatsappColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/whatsapp-colored.svg'))
+const NcLogoWhatsapp = defineAsyncComponent(() => import('~icons/nc-icons-v2/whatsapp.svg'))
+const NcLogoWorkdayColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/workday-colored.svg'))
+const NcLogoWorkdayColoredOutline = defineAsyncComponent(() => import('~icons/nc-icons-v2/workday-colored-outline.svg'))
+const NcLogoWorkday = defineAsyncComponent(() => import('~icons/nc-icons-v2/workday.svg'))
+const NcLogoZendeskColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/zendesk-colored.svg'))
+const NcLogoZendesk = defineAsyncComponent(() => import('~icons/nc-icons-v2/zendesk.svg'))
+const NcLogoZohoColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/zoho-colored.svg'))
+const NcLogoZoho = defineAsyncComponent(() => import('~icons/nc-icons-v2/zoho.svg'))
+const NcLogoBaserowColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/baserow-colored.svg'))
+const NcLogoSoftrColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/softr-colored.svg'))
+const NcLogoNotionColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/notion-colored.svg'))
+const NcLogoCodaColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/coda-colored.svg'))
+const NcLogoRetoolColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/retool-colored.svg'))
+const NcLogoN8nColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/n8n-colored.svg'))
+const NcLogoZapierColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/zapier-colored.svg'))
+const NcLogoMakeColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/make-colored.svg'))
+const NcLogoCrewAi = defineAsyncComponent(() => import('~icons/nc-icons-v2/crew-ai.svg'))
+const NcLogoManusIm = defineAsyncComponent(() => import('~icons/nc-icons-v2/manus-im.svg'))
+const NcLogoHuggingface = defineAsyncComponent(() => import('~icons/nc-icons-v2/huggingface-colored.svg'))
+const NcLogoReplitAi = defineAsyncComponent(() => import('~icons/nc-icons-v2/replit-ai-colored.svg'))
+const NcLogoLangchain = defineAsyncComponent(() => import('~icons/nc-icons-v2/langchain.svg'))
+const NcLogoAlibabaAi = defineAsyncComponent(() => import('~icons/nc-icons-v2/alibaba-ai.svg'))
+const NcLogoBasetenAi = defineAsyncComponent(() => import('~icons/nc-icons-v2/baseten-ai.svg'))
+const NcLogoCerebrasAi = defineAsyncComponent(() => import('~icons/nc-icons-v2/cerebras-ai.svg'))
+const NcLogoCohereAi = defineAsyncComponent(() => import('~icons/nc-icons-v2/cohere-ai.svg'))
+const NcLogoDeepinfraAi = defineAsyncComponent(() => import('~icons/nc-icons-v2/deepinfra-ai.svg'))
+const NcLogoFireworksAi = defineAsyncComponent(() => import('~icons/nc-icons-v2/fireworks-ai.svg'))
+const NcLogoMistralAi = defineAsyncComponent(() => import('~icons/nc-icons-v2/mistral-ai.svg'))
+const NcLogoTogetherAi = defineAsyncComponent(() => import('~icons/nc-icons-v2/together-ai.svg'))
+const NcLogoVercelAi = defineAsyncComponent(() => import('~icons/nc-icons-v2/vercel-ai.svg'))
+const NcLogoXaiAi = defineAsyncComponent(() => import('~icons/nc-icons-v2/xai-ai.svg'))
+const NcLogoBambooHrColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/bamboo-hr-colored.svg'))
+const NcLogoDockerColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/docker-colored.svg'))
+const NcLogoHootsuiteColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/hootsuite-colored.svg'))
+const NcLogoGongColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/gong-colored.svg'))
+const NcLogoProductBoardColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/product-board-colored.svg'))
+const NcLogoXeroColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/xero-colored.svg'))
+const NcLogoSketchColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/sketch-colored.svg'))
+const NcLogoLookerColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/looker-colored.svg'))
+const NcLogoPowerLogoColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/power-logo-colored.svg'))
+const NcLogoClickupColored = defineAsyncComponent(() => import('~icons/nc-icons-v2/clickup-colored.svg'))
 
-import NcSendAlt from '~icons/nc-icons-v2/send-alt.svg'
-import NcSendHorizontal from '~icons/nc-icons-v2/send-horizontal.svg'
-import NcBaseOutline from '~icons/nc-icons-v2/base-outline.svg'
-import NcBasePrivate from '~icons/nc-icons-v2/base-private.svg'
-import NcBaseOutlineDuo from '~icons/nc-icons-v2/base-outline-duo.svg'
-import NcSearchDuo from '~icons/nc-icons-v2/search-duo.svg'
-import NcSettingsDuo from '~icons/nc-icons-v2/settings-duo.svg'
-import NcIntegrationDuo from '~icons/nc-icons-v2/integration-duo.svg'
-import NcMegaPhoneDuo from '~icons/nc-icons-v2/mega-phone-duo.svg'
-import NcNotificationDuo from '~icons/nc-icons-v2/notification-duo.svg'
-import NcLayout from '~icons/nc-icons-v2/layout.svg'
-import NcPlusCircleSolid from '~icons/nc-icons-v2/plus-circle-solid.svg'
-import NcHeadphone from '~icons/nc-icons-v2/headphone'
-import NcPaintRoller from '~icons/nc-icons-v2/paint-roller.svg'
-import NcConditions from '~icons/nc-icons-v2/conditions.svg'
-import NcSun from '~icons/nc-icons-v2/sun.svg'
-import NcSunMoon from '~icons/nc-icons-v2/sun-moon.svg'
+const NcSendAlt = defineAsyncComponent(() => import('~icons/nc-icons-v2/send-alt.svg'))
+const NcSendHorizontal = defineAsyncComponent(() => import('~icons/nc-icons-v2/send-horizontal.svg'))
+const NcBaseOutline = defineAsyncComponent(() => import('~icons/nc-icons-v2/base-outline.svg'))
+const NcBasePrivate = defineAsyncComponent(() => import('~icons/nc-icons-v2/base-private.svg'))
+const NcBaseOutlineDuo = defineAsyncComponent(() => import('~icons/nc-icons-v2/base-outline-duo.svg'))
+const NcSearchDuo = defineAsyncComponent(() => import('~icons/nc-icons-v2/search-duo.svg'))
+const NcSettingsDuo = defineAsyncComponent(() => import('~icons/nc-icons-v2/settings-duo.svg'))
+const NcIntegrationDuo = defineAsyncComponent(() => import('~icons/nc-icons-v2/integration-duo.svg'))
+const NcMegaPhoneDuo = defineAsyncComponent(() => import('~icons/nc-icons-v2/mega-phone-duo.svg'))
+const NcNotificationDuo = defineAsyncComponent(() => import('~icons/nc-icons-v2/notification-duo.svg'))
+const NcLayout = defineAsyncComponent(() => import('~icons/nc-icons-v2/layout.svg'))
+const NcPlusCircleSolid = defineAsyncComponent(() => import('~icons/nc-icons-v2/plus-circle-solid.svg'))
+const NcHeadphone = defineAsyncComponent(() => import('~icons/nc-icons-v2/headphone'))
+const NcPaintRoller = defineAsyncComponent(() => import('~icons/nc-icons-v2/paint-roller.svg'))
+const NcConditions = defineAsyncComponent(() => import('~icons/nc-icons-v2/conditions.svg'))
+const NcSun = defineAsyncComponent(() => import('~icons/nc-icons-v2/sun.svg'))
+const NcSunMoon = defineAsyncComponent(() => import('~icons/nc-icons-v2/sun-moon.svg'))
 
-import MdiNcCheckBold from '~icons/nc-icons/mdi-check-bold'
-import MdiNcCropSquare from '~icons/nc-icons/mdi-crop-square'
-import MdiNcCheckCircleOutline from '~icons/nc-icons/mdi-check-circle-outline'
-import MdiNcCheckboxBlankCircleOutline from '~icons/nc-icons/mdi-checkbox-blank-circle-outline'
-import MdiNcStar from '~icons/nc-icons/mdi-star'
-import MdiNcStarOutline from '~icons/nc-icons/mdi-star-outline'
-import MdiNcHeartOutline from '~icons/nc-icons/mdi-heart-outline'
-import MdiNcHeart from '~icons/nc-icons/mdi-heart'
-import MdiNcMoonFull from '~icons/nc-icons/mdi-moon-full'
-import MdiNcMoonNew from '~icons/nc-icons/mdi-moon-new'
-import MdiNcThumbUp from '~icons/nc-icons/mdi-thumb-up'
-import MdiNcThumbUpOutline from '~icons/nc-icons/mdi-thumb-up-outline'
-import MdiNcFlag from '~icons/nc-icons/mdi-flag'
-import MdiNcFlagOutline from '~icons/nc-icons/mdi-flag-outline'
-import MdiNcAttachFile from '~icons/nc-icons/mdi-attach'
-import MdiCloudKeyOutline from '~icons/mdi/cloud-key-outline'
-import NcDiscordForum from '~icons/nc-icons/discord-forum'
-import NcCrown from '~icons/nc-icons-v2/crown'
-import NcMultiCircle from '~icons/nc-icons-v2/multi-circle'
-import NcChatwoot from '~icons/nc-icons-v2/chatwoot'
-import NcGraduationCap from '~icons/nc-icons-v2/graduation-cap'
-import NcSupportAgent from '~icons/nc-icons-v2/support-agent'
-import NcBuilding from '~icons/nc-icons-v2/building'
-import NcExtUrlPreviewEmptyState from '~icons/nc-icons/extension-url-preview-empty-state'
-import NcClipboardType from '~icons/nc-icons-v2/clipboard-type'
-import NcKeyboardIcon from '~icons/nc-icons-v2/keyboard'
+const MdiNcCheckBold = defineAsyncComponent(() => import('~icons/nc-icons/mdi-check-bold'))
+const MdiNcCropSquare = defineAsyncComponent(() => import('~icons/nc-icons/mdi-crop-square'))
+const MdiNcCheckCircleOutline = defineAsyncComponent(() => import('~icons/nc-icons/mdi-check-circle-outline'))
+const MdiNcCheckboxBlankCircleOutline = defineAsyncComponent(() => import('~icons/nc-icons/mdi-checkbox-blank-circle-outline'))
+const MdiNcStar = defineAsyncComponent(() => import('~icons/nc-icons/mdi-star'))
+const MdiNcStarOutline = defineAsyncComponent(() => import('~icons/nc-icons/mdi-star-outline'))
+const MdiNcHeartOutline = defineAsyncComponent(() => import('~icons/nc-icons/mdi-heart-outline'))
+const MdiNcHeart = defineAsyncComponent(() => import('~icons/nc-icons/mdi-heart'))
+const MdiNcMoonFull = defineAsyncComponent(() => import('~icons/nc-icons/mdi-moon-full'))
+const MdiNcMoonNew = defineAsyncComponent(() => import('~icons/nc-icons/mdi-moon-new'))
+const MdiNcThumbUp = defineAsyncComponent(() => import('~icons/nc-icons/mdi-thumb-up'))
+const MdiNcThumbUpOutline = defineAsyncComponent(() => import('~icons/nc-icons/mdi-thumb-up-outline'))
+const MdiNcFlag = defineAsyncComponent(() => import('~icons/nc-icons/mdi-flag'))
+const MdiNcFlagOutline = defineAsyncComponent(() => import('~icons/nc-icons/mdi-flag-outline'))
+const MdiNcAttachFile = defineAsyncComponent(() => import('~icons/nc-icons/mdi-attach'))
+const MdiCloudKeyOutline = defineAsyncComponent(() => import('~icons/mdi/cloud-key-outline'))
+const NcDiscordForum = defineAsyncComponent(() => import('~icons/nc-icons/discord-forum'))
+const NcCrown = defineAsyncComponent(() => import('~icons/nc-icons-v2/crown'))
+const NcMultiCircle = defineAsyncComponent(() => import('~icons/nc-icons-v2/multi-circle'))
+const NcChatwoot = defineAsyncComponent(() => import('~icons/nc-icons-v2/chatwoot'))
+const NcGraduationCap = defineAsyncComponent(() => import('~icons/nc-icons-v2/graduation-cap'))
+const NcSupportAgent = defineAsyncComponent(() => import('~icons/nc-icons-v2/support-agent'))
+const NcBuilding = defineAsyncComponent(() => import('~icons/nc-icons-v2/building'))
+const NcExtUrlPreviewEmptyState = defineAsyncComponent(() => import('~icons/nc-icons/extension-url-preview-empty-state'))
+const NcClipboardType = defineAsyncComponent(() => import('~icons/nc-icons-v2/clipboard-type'))
+const NcKeyboardIcon = defineAsyncComponent(() => import('~icons/nc-icons-v2/keyboard'))
 
 // keep it for reference
 // todo: remove it after all icons are migrated
