@@ -46,14 +46,14 @@
   font-style: normal;
   font-weight: 350;
   font-display: swap;
-  src: url('./InterVariable.ttf') format('truetype');
+  src: url('./InterVariable.woff2') format('woff2');
 }
 @font-face {
   font-family: 'Inter';
   font-style: italic;
   font-weight: 350;
   font-display: swap;
-  src: url('./InterVariable.ttf') format('truetype');
+  src: url('./InterVariable.woff2') format('woff2');
 }
 @font-face {
   font-family: 'Inter';
@@ -74,14 +74,14 @@
   font-style: normal;
   font-weight: 450;
   font-display: swap;
-  src: url('./InterVariable.ttf') format('truetype');
+  src: url('./InterVariable.woff2') format('woff2');
 }
 @font-face {
   font-family: 'Inter';
   font-style: italic;
   font-weight: 450;
   font-display: swap;
-  src: url('./InterVariable.ttf') format('truetype');
+  src: url('./InterVariable.woff2') format('woff2');
 }
 @font-face {
   font-family: 'Inter';
@@ -102,14 +102,14 @@
   font-style: normal;
   font-weight: 550;
   font-display: swap;
-  src: url('./InterVariable.ttf') format('truetype');
+  src: url('./InterVariable.woff2') format('woff2');
 }
 @font-face {
   font-family: 'Inter';
   font-style: italic;
   font-weight: 550;
   font-display: swap;
-  src: url('./InterVariable.ttf') format('truetype');
+  src: url('./InterVariable.woff2') format('woff2');
 }
 
 @font-face {
@@ -131,14 +131,14 @@
   font-style: normal;
   font-weight: 650;
   font-display: swap;
-  src: url('./InterVariable.ttf') format('truetype');
+  src: url('./InterVariable.woff2') format('woff2');
 }
 @font-face {
   font-family: 'Inter';
   font-style: italic;
   font-weight: 650;
   font-display: swap;
-  src: url('./InterVariable.ttf') format('truetype');
+  src: url('./InterVariable.woff2') format('woff2');
 }
 @font-face {
   font-family: 'Inter';
@@ -159,14 +159,14 @@
   font-style: normal;
   font-weight: 750;
   font-display: swap;
-  src: url('./InterVariable.ttf') format('truetype');
+  src: url('./InterVariable.woff2') format('woff2');
 }
 @font-face {
   font-family: 'Inter';
   font-style: italic;
   font-weight: 750;
   font-display: swap;
-  src: url('./InterVariable.ttf') format('truetype');
+  src: url('./InterVariable.woff2') format('woff2');
 }
 @font-face {
   font-family: 'Inter';
@@ -187,14 +187,14 @@
   font-style: normal;
   font-weight: 850;
   font-display: swap;
-  src: url('./InterVariable.ttf') format('truetype');
+  src: url('./InterVariable.woff2') format('woff2');
 }
 @font-face {
   font-family: 'Inter';
   font-style: italic;
   font-weight: 850;
   font-display: swap;
-  src: url('./InterVariable.ttf') format('truetype');
+  src: url('./InterVariable.woff2') format('woff2');
 }
 @font-face {
   font-family: 'Inter';
@@ -215,14 +215,14 @@
   font-style: normal;
   font-weight: 950;
   font-display: swap;
-  src: url('./InterVariable.ttf') format('truetype');
+  src: url('./InterVariable.woff2') format('woff2');
 }
 @font-face {
   font-family: 'Inter';
   font-style: italic;
   font-weight: 950;
   font-display: swap;
-  src: url('./InterVariable.ttf') format('truetype');
+  src: url('./InterVariable.woff2') format('woff2');
 }
 
 /* Fallback for all browsers */
