@@ -39,7 +39,31 @@ export default defineNuxtConfig({
       hideMessageBubble: true,
     },
   },
-  spaLoadingTemplate: false,
+  spaLoadingTemplate: './spa-loading-template.html',
+
+  // Emit .gz/.br siblings for the generated static assets so the server can
+  // serve precompressed text resources (JS/CSS/SVG/JSON) to clients that
+  // accept those encodings.
+  nitro: {
+    compressPublicAssets: { gzip: true, brotli: true },
+    hooks: {
+      // With ssr disabled nothing but the static boot shell (which carries
+      // its own inline styles) can paint before the entry script executes,
+      // and the script graph is far larger than the stylesheets, so the app
+      // CSS is always ready before first component render. Loading the
+      // stylesheets with the media-swap pattern keeps them off the paint
+      // critical path instead of render-blocking the shell.
+      'prerender:generate'(route) {
+        if (route.fileName?.endsWith('.html') && typeof route.contents === 'string') {
+          route.contents = route.contents.replace(
+            /<link rel="stylesheet" href="(\/_nuxt\/[^"]+\.css)"([^>]*)>/g,
+            '<link rel="stylesheet" href="$1"$2 media="print" onload="this.onload=null;this.media=\'all\'">' +
+              '<noscript><link rel="stylesheet" href="$1"$2></noscript>',
+          )
+        }
+      },
+    },
+  },
 
   app: {
     // out-in page transitions permanently blank the outlet on Nuxt 4: a re-keyed page <Suspense>
